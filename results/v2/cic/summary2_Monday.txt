@@ -1,0 +1,5 @@
+Monday   R2017  BENIGN                       flows= 249213 sig=   171 intel=     3 info=  6992
+Monday   C1     BENIGN                       flows= 249213 sig=   172 intel=  6095 info=  7892
+Monday   MID    BENIGN                       flows= 249213 sig=   172 intel=  6095 info=  7923
+Monday   C2     BENIGN                       flows= 249213 sig=   172 intel=  6095 info=  7941
+Monday   C3     BENIGN                       flows= 249213 sig=   173 intel=  6095 info=  7941

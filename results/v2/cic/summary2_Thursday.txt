@@ -1,0 +1,25 @@
+Thursday R2017  BENIGN                       flows= 256782 sig=   822 intel=     2 info=  5506
+Thursday R2017  Infiltration                 flows=      6 sig=     5 intel=     0 info=     0
+Thursday R2017  Web Attack - Brute Force     flows=   1363 sig=     3 intel=     0 info=     7
+Thursday R2017  Web Attack - Sql Injection   flows=     12 sig=     8 intel=     0 info=     0
+Thursday R2017  Web Attack - XSS             flows=    625 sig=    16 intel=     0 info=     3
+Thursday C1     BENIGN                       flows= 256782 sig=   824 intel=     2 info=  6075
+Thursday C1     Infiltration                 flows=      6 sig=     5 intel=     0 info=     0
+Thursday C1     Web Attack - Brute Force     flows=   1363 sig=     3 intel=     0 info=     7
+Thursday C1     Web Attack - Sql Injection   flows=     12 sig=     8 intel=     0 info=     0
+Thursday C1     Web Attack - XSS             flows=    625 sig=    16 intel=     0 info=     3
+Thursday MID    BENIGN                       flows= 256782 sig=   814 intel=     2 info=  6121
+Thursday MID    Infiltration                 flows=      6 sig=     5 intel=     0 info=     0
+Thursday MID    Web Attack - Brute Force     flows=   1363 sig=     3 intel=     0 info=     7
+Thursday MID    Web Attack - Sql Injection   flows=     12 sig=     8 intel=     0 info=     0
+Thursday MID    Web Attack - XSS             flows=    625 sig=    16 intel=     0 info=     3
+Thursday C2     BENIGN                       flows= 256782 sig=   829 intel=     2 info=  6146
+Thursday C2     Infiltration                 flows=      6 sig=     5 intel=     0 info=     0
+Thursday C2     Web Attack - Brute Force     flows=   1363 sig=     3 intel=     0 info=     7
+Thursday C2     Web Attack - Sql Injection   flows=     12 sig=     8 intel=     0 info=     0
+Thursday C2     Web Attack - XSS             flows=    625 sig=    16 intel=     0 info=     3
+Thursday C3     BENIGN                       flows= 256782 sig=   830 intel=     2 info=  6163
+Thursday C3     Infiltration                 flows=      6 sig=     5 intel=     0 info=     0
+Thursday C3     Web Attack - Brute Force     flows=   1363 sig=     3 intel=     0 info=     7
+Thursday C3     Web Attack - Sql Injection   flows=     12 sig=     8 intel=     0 info=     0
+Thursday C3     Web Attack - XSS             flows=    625 sig=    16 intel=     0 info=     3

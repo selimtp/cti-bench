@@ -1,0 +1,132 @@
+{
+ "config": "C2",
+ "alerts_unmatched": 0,
+ "attacks": [
+  51,
+  66
+ ],
+ "benign_fp": [
+  0,
+  0
+ ],
+ "attacks_strict": [
+  51,
+  66
+ ],
+ "benign_fp_strict": [
+  0,
+  0
+ ],
+ "by_category_strict": {
+  "cve": [
+   51,
+   66
+  ]
+ },
+ "by_category": {
+  "cve": [
+   51,
+   66
+  ]
+ },
+ "cve_by_year": {
+  "2014": {
+   "any": [
+    6,
+    6
+   ],
+   "strict": [
+    6,
+    6
+   ],
+   "specific": [
+    0,
+    6
+   ]
+  },
+  "2018": {
+   "any": [
+    12,
+    12
+   ],
+   "strict": [
+    12,
+    12
+   ],
+   "specific": [
+    12,
+    12
+   ]
+  },
+  "2020": {
+   "any": [
+    6,
+    6
+   ],
+   "strict": [
+    6,
+    6
+   ],
+   "specific": [
+    6,
+    6
+   ]
+  },
+  "2021": {
+   "any": [
+    6,
+    12
+   ],
+   "strict": [
+    6,
+    12
+   ],
+   "specific": [
+    0,
+    12
+   ]
+  },
+  "2024": {
+   "any": [
+    6,
+    6
+   ],
+   "strict": [
+    6,
+    6
+   ],
+   "specific": [
+    0,
+    6
+   ]
+  },
+  "2025": {
+   "any": [
+    12,
+    12
+   ],
+   "strict": [
+    12,
+    12
+   ],
+   "specific": [
+    6,
+    12
+   ]
+  },
+  "2026": {
+   "any": [
+    3,
+    12
+   ],
+   "strict": [
+    3,
+    12
+   ],
+   "specific": [
+    0,
+    12
+   ]
+  }
+ }
+}

@@ -1,0 +1,42 @@
+# environments, secrets, state
+.venv/
+.env
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.bak
+*.orig
+*.v1
+__pycache__/
+gcp/run_all.log
+
+# runtime data (large or regenerated)
+logs/
+logs_archive/
+suricata-lib/
+*.pcap
+*.tgz
+!data/nuclei-templates-selected.tgz
+
+# results: keep only summaries, small CSV/JSON and figures
+results/**
+!results/**/
+!results/**/*.png
+!results/**/*.md
+!results/**/*.py
+!results/**/*_summary.json
+!results/**/offline_cost.csv
+!results/**/summary*.txt
+!results/v3/ioc/otx_full_meta.txt
+results/demo/
+results/old_gcp_invalid/
+results/rulesets_final/
+
+# report: keep build scripts, tables and figures, not drafts
+report/*
+!report/assets/
+!report/tables_v3.md
+!report/new_references.md
+
+# internal notes
+HANDOFF_CLAUDE_CODE.md

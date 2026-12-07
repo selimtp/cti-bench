@@ -1,0 +1,12 @@
+name,cve,image,cport,extra
+es,CVE-2014-3120,vulhub/elasticsearch:1.1.1,9200,
+drupal,CVE-2018-7600,vulhub/drupal:8.5.0,80,
+jenkins,CVE-2018-1000861,vulhub/jenkins:2.138,8080,--init
+flink,CVE-2020-17519,vulhub/flink:1.11.2,8081,CMD:jobmanager
+nacos,CVE-2021-29442,vulhub/nacos:1.4.0,8848,
+druid,CVE-2021-25646,vulhub/apache-druid:0.20.0,8888,
+aiohttp,CVE-2024-23334,vulhub/aiohttp:3.9.1,8080,
+langflow,CVE-2025-3248,vulhub/langflow:1.2.0,7860,-e LANGFLOW_HOST=0.0.0.0 -e LANGFLOW_AUTO_LOGIN=false -e LANGFLOW_SUPERUSER=administrator -e LANGFLOW_SUPERUSER_PASSWORD=vulhub -e DO_NOT_TRACK=true -e GIT_PYTHON_REFRESH=quiet
+nextjs,CVE-2025-55182,vulhub/nextjs:15.5.6,3000,
+gotenberg,CVE-2026-40281,vulhub/gotenberg:8.30.1,3000,
+nginxui,CVE-2026-27944,vulhub/nginx-ui:2.3.2,9000,-e NGINX_UI_NODE_SKIP_INSTALLATION=true

@@ -1,0 +1,25 @@
+R2017      BENIGN                              flows=  466209 any=   7037 strict=    183
+R2017      Infiltration                        flows=       6 any=      0 strict=      0
+R2017      Web Attack - Brute Force            flows=    1363 any=      0 strict=      0
+R2017      Web Attack - Sql Injection          flows=      12 any=      0 strict=      0
+R2017      Web Attack - XSS                    flows=     625 any=      0 strict=      0
+C1         BENIGN                              flows=  466209 any=  13916 strict=   6483
+C1         Infiltration                        flows=       6 any=      0 strict=      0
+C1         Web Attack - Brute Force            flows=    1363 any=      0 strict=      0
+C1         Web Attack - Sql Injection          flows=      12 any=      0 strict=      0
+C1         Web Attack - XSS                    flows=     625 any=      0 strict=      0
+MID        BENIGN                              flows=  466209 any=  13947 strict=   6483
+MID        Infiltration                        flows=       6 any=      0 strict=      0
+MID        Web Attack - Brute Force            flows=    1363 any=      0 strict=      0
+MID        Web Attack - Sql Injection          flows=      12 any=      0 strict=      0
+MID        Web Attack - XSS                    flows=     625 any=      0 strict=      0
+C2         BENIGN                              flows=  466209 any=  13965 strict=   6483
+C2         Infiltration                        flows=       6 any=      0 strict=      0
+C2         Web Attack - Brute Force            flows=    1363 any=      0 strict=      0
+C2         Web Attack - Sql Injection          flows=      12 any=      0 strict=      0
+C2         Web Attack - XSS                    flows=     625 any=      0 strict=      0
+C3         BENIGN                              flows=  466209 any=  13966 strict=   6484
+C3         Infiltration                        flows=       6 any=      0 strict=      0
+C3         Web Attack - Brute Force            flows=    1363 any=      0 strict=      0
+C3         Web Attack - Sql Injection          flows=      12 any=      0 strict=      0
+C3         Web Attack - XSS                    flows=     625 any=      0 strict=      0

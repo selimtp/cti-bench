@@ -1,0 +1,27 @@
+services:
+  juice-shop:
+    image: bkimminich/juice-shop
+    container_name: juice-shop
+    ports:
+      - "3000:3000"
+
+  suricata:
+    image: jasonish/suricata:latest
+    container_name: suricata
+    network_mode: "service:juice-shop"
+    cap_add:
+      - NET_ADMIN
+      - NET_RAW
+      - SYS_NICE
+    volumes:
+      - ./rules:/rules
+      - ./logs:/var/log/suricata
+      - ./suricata-lib:/var/lib/suricata
+    command: >
+      suricata -i eth0
+      -S /var/lib/suricata/rules/suricata.rules
+      -l /var/log/suricata
+      --set stream.checksum-validation=no
+      --set stream.inline=no
+    depends_on:
+      - juice-shop
